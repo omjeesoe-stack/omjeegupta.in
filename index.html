@@ -3,243 +3,1008 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Om Jee Gupta | Assistant Professor of Marketing</title>
+<meta name="description" content="Dr. Om Jee Gupta, Assistant Professor of Marketing at Jaipuria Institute of Management, Lucknow. Research in consumer behaviour, healthcare marketing, dark patterns, and experiential management education.">
+<meta name="author" content="Dr. Om Jee Gupta">
+<meta name="theme-color" content="#5E0F19">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dr. Om Jee Gupta | Marketing Scholar & Educator">
+<meta property="og:description" content="Research, experiential pedagogy, interactive simulations, executive MDPs, and consulting in consumer behaviour and healthcare marketing.">
+<meta property="og:image" content="https://omjeesoe-stack.github.io/Website_Personal_Om/Om_Photo.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%235E0F19'/%3E%3Ctext x='50' y='67' font-size='50' text-anchor='middle' fill='%23FAF7F2' font-family='Georgia,serif'%3EOG%3C/text%3E%3C/svg%3E">
+<title>Dr. Om Jee Gupta | Marketing Scholar &amp; Educator</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-:root{
-  --crimson:#9b1c2e;--crimson-dark:#7a1522;--crimson-soft:#c0394a;
-  --crimson-pale:#fdeef0;--pearl:#fdf8f5;--pearl-2:#f5ede8;
-  --white:#fff;--text:#1c1c1c;--muted:#6b7280;--border:#e8dcd8;
-  --shadow:0 2px 12px rgba(155,28,46,.08);--shadow-hover:0 6px 24px rgba(155,28,46,.15);
+:root {
+  --crimson: #821725;
+  --crimson-dark: #5E0F19;
+  --crimson-soft: #A62C3C;
+  --crimson-tint: #F8ECEE;
+  --gold: #B07D3B;
+  --gold-tint: #FBF5EB;
+  --bg-warm: #FAF7F2;
+  --bg-card: #FFFDF9;
+  --bg-subtle: #F3EDE4;
+  --ink: #1F1D1A;
+  --ink-soft: #4A453E;
+  --muted: #6E675F;
+  --border: #E6DDD0;
+  --border-strong: #D5C8B6;
+  --shadow-sm: 0 2px 10px rgba(31, 29, 26, 0.04);
+  --shadow-md: 0 8px 28px rgba(94, 15, 25, 0.08);
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --radius: 12px;
 }
-body{font-family:'Georgia',serif;background:var(--pearl);color:var(--text);line-height:1.75;font-size:15px}
-a{color:var(--crimson);text-decoration:none;transition:color .2s}
-a:hover{color:var(--crimson-dark);text-decoration:underline}
-img{max-width:100%}
 
-/* ── NAVBAR ── */
-nav{position:sticky;top:0;z-index:200;background:var(--crimson-dark);box-shadow:0 2px 16px rgba(0,0,0,.25)}
-.nav-wrap{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 1.5rem;height:54px;gap:1rem}
-.nav-logo{color:#fff;font-size:14px;font-weight:bold;font-family:sans-serif;letter-spacing:.4px;white-space:nowrap}
-.nav-links{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
-.nav-links::-webkit-scrollbar{display:none}
-.nav-links a{color:rgba(255,255,255,.82);font-family:sans-serif;font-size:12.5px;padding:6px 11px;border-radius:4px;transition:all .2s;letter-spacing:.2px;white-space:nowrap}
-.nav-links a:hover{background:rgba(255,255,255,.15);color:#fff;text-decoration:none}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-serif);
+  background-color: var(--bg-warm);
+  color: var(--ink);
+  line-height: 1.75;
+  font-size: 16.5px;
+  -webkit-font-smoothing: antialiased;
+}
 
-/* ── HERO ── */
-.hero{background:linear-gradient(135deg,var(--crimson-dark) 0%,var(--crimson) 60%,#c0394a 100%);color:#fff;padding:4rem 1.5rem 3.5rem;position:relative;overflow:hidden}
-.hero::before{content:'';position:absolute;right:-80px;top:-80px;width:400px;height:400px;border-radius:50%;background:rgba(255,255,255,.04)}
-.hero::after{content:'';position:absolute;left:-60px;bottom:-100px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.03)}
-.hero-wrap{max-width:1080px;margin:0 auto;display:flex;gap:2.5rem;align-items:center;position:relative;z-index:1}
-.hero-photo{width:140px;height:140px;border-radius:50%;border:4px solid rgba(255,255,255,.35);flex-shrink:0;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.3)}
-.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center top}
-.hero-text h1{font-size:2.2rem;font-weight:normal;letter-spacing:.3px;margin-bottom:.3rem}
-.hero-text .role{font-size:1rem;opacity:.92;font-family:sans-serif;margin-bottom:.15rem}
-.hero-text .inst{font-size:.88rem;opacity:.78;font-family:sans-serif;margin-bottom:.9rem}
-.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:1.25rem}
-.hero-tag{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:rgba(255,255,255,.92);font-family:sans-serif;font-size:11.5px;padding:3px 12px;border-radius:20px}
-.hero-links{display:flex;flex-wrap:wrap;gap:8px}
-.hero-link{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);color:#fff;font-family:sans-serif;font-size:12px;padding:6px 14px;border-radius:6px;transition:all .2s;display:inline-flex;align-items:center;gap:5px}
-.hero-link:hover{background:rgba(255,255,255,.25);text-decoration:none;transform:translateY(-1px)}
-.hero-link.cv-btn{background:#fff;color:var(--crimson-dark);font-weight:700;border-color:#fff}
-.hero-link.cv-btn:hover{background:var(--crimson-pale);color:var(--crimson-dark)}
+a { color: var(--crimson); text-decoration: none; transition: all 0.2s ease; }
+a:hover { color: var(--crimson-dark); }
+img { max-width: 100%; display: block; }
 
-/* ── STATS STRIP ── */
-.stats{background:var(--white);border-bottom:1px solid var(--border);box-shadow:var(--shadow)}
-.stats-wrap{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:repeat(6,1fr)}
-.stat{text-align:center;padding:1.1rem .5rem;border-right:1px solid var(--border);transition:background .2s}
-.stat:last-child{border-right:none}
-.stat:hover{background:var(--crimson-pale)}
-.stat-n{font-size:1.45rem;font-weight:bold;color:var(--crimson);font-family:sans-serif;line-height:1.1}
-.stat-l{font-size:11px;color:var(--muted);font-family:sans-serif;margin-top:4px}
+/* ── TOP NAVIGATION ── */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  background: rgba(94, 15, 25, 0.97);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+.nav-wrap {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.25rem;
+  min-height: 58px;
+  gap: 1rem;
+}
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #FFFDF9;
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  font-weight: 500;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.nav-monogram {
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  background: rgba(255, 253, 249, 0.15);
+  border: 1px solid rgba(255, 253, 249, 0.3);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  color: #FFFDF9;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 6px 0;
+}
+.nav-links::-webkit-scrollbar { display: none; }
+.nav-links a {
+  color: rgba(255, 253, 249, 0.85);
+  font-family: var(--font-sans);
+  font-size: 0.79rem;
+  font-weight: 500;
+  padding: 6px 11px;
+  border-radius: 6px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.nav-links a:hover, .nav-links a.active {
+  background: rgba(255, 253, 249, 0.18);
+  color: #FFFDF9;
+}
 
-/* ── LAYOUT ── */
-.page{max-width:1080px;margin:0 auto;padding:2.5rem 1.5rem;display:grid;grid-template-columns:260px 1fr;gap:2.25rem;align-items:start}
+/* ── HERO SECTION ── */
+.hero {
+  background: radial-gradient(circle at 85% 20%, #9E2434 0%, var(--crimson) 45%, var(--crimson-dark) 100%);
+  color: #FFFDF9;
+  padding: 4rem 1.5rem 3.5rem;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 253, 249, 0.07) 1px, transparent 1px);
+  background-size: 24px 24px;
+  pointer-events: none;
+}
+.hero-wrap {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 168px 1fr;
+  gap: 2.75rem;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+.hero-photo-frame {
+  position: relative;
+  width: 168px;
+  height: 168px;
+}
+.hero-photo-frame::after {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 1px dashed rgba(255, 253, 249, 0.35);
+  pointer-events: none;
+}
+.hero-photo {
+  width: 168px;
+  height: 168px;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 253, 249, 0.88);
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+  background: var(--crimson-dark);
+}
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: #F7DFB9;
+  margin-bottom: 0.5rem;
+}
+.hero-text h1 {
+  font-family: var(--font-serif);
+  font-size: 2.6rem;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.3px;
+  margin-bottom: 0.45rem;
+}
+.hero-role {
+  font-family: var(--font-sans);
+  font-size: 1.02rem;
+  font-weight: 500;
+  color: rgba(255, 253, 249, 0.95);
+  margin-bottom: 0.2rem;
+}
+.hero-inst {
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  color: rgba(255, 253, 249, 0.8);
+  margin-bottom: 1.15rem;
+}
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 1.35rem;
+}
+.hero-tag {
+  background: rgba(255, 253, 249, 0.11);
+  border: 1px solid rgba(255, 253, 249, 0.22);
+  color: #FFFDF9;
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 500;
+  padding: 4px 13px;
+  border-radius: 999px;
+}
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.hero-link {
+  background: rgba(255, 253, 249, 0.14);
+  border: 1px solid rgba(255, 253, 249, 0.28);
+  color: #FFFDF9;
+  font-family: var(--font-sans);
+  font-size: 0.79rem;
+  font-weight: 600;
+  padding: 8px 15px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+.hero-link:hover {
+  background: #FFFDF9;
+  color: var(--crimson-dark);
+  transform: translateY(-1px);
+}
+.hero-link.cv-primary {
+  background: #F7DFB9;
+  color: var(--crimson-dark);
+  border-color: #F7DFB9;
+}
+.hero-link.cv-primary:hover {
+  background: #FFFDF9;
+  color: var(--crimson-dark);
+}
+
+/* ── IMPACT BAR ── */
+.stats {
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+.stats-wrap {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+}
+.stat {
+  text-align: center;
+  padding: 1.2rem 0.75rem;
+  border-right: 1px solid var(--border);
+  transition: background 0.2s;
+}
+.stat:last-child { border-right: none; }
+.stat:hover { background: var(--crimson-tint); }
+.stat-n {
+  font-family: var(--font-serif);
+  font-size: 1.65rem;
+  font-weight: 600;
+  color: var(--crimson);
+  line-height: 1.1;
+}
+.stat-l {
+  font-family: var(--font-sans);
+  font-size: 0.71rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 5px;
+}
+
+/* ── MAIN WORKSPACE LAYOUT ── */
+.page {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 4rem;
+  display: grid;
+  grid-template-columns: 290px 1fr;
+  gap: 2.75rem;
+  align-items: start;
+}
 
 /* ── SIDEBAR ── */
-.sidebar{display:flex;flex-direction:column;gap:1rem;position:sticky;top:70px}
-.scard{background:var(--white);border:1px solid var(--border);border-radius:8px;overflow:hidden;box-shadow:var(--shadow);transition:box-shadow .2s}
-.scard:hover{box-shadow:var(--shadow-hover)}
-.scard-head{background:var(--crimson);color:#fff;font-family:sans-serif;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:.55rem 1rem}
-.scard-body{padding:.9rem 1rem}
-.scard-body p,.scard-body span{font-family:sans-serif;font-size:.82rem;color:var(--muted);line-height:1.65;display:block;margin-bottom:.2rem}
-.scard-body a{font-family:sans-serif;font-size:.82rem;color:var(--crimson);display:flex;align-items:center;gap:6px;padding:4px 0;border-bottom:1px solid var(--border);transition:all .2s}
-.scard-body a:last-child{border-bottom:none}
-.scard-body a:hover{color:var(--crimson-dark);padding-left:4px;text-decoration:none}
-.scard-body a::before{content:'›';font-size:14px;color:var(--crimson-soft)}
-.itag{display:inline-block;background:var(--crimson-pale);color:var(--crimson);font-family:sans-serif;font-size:11px;padding:3px 9px;border-radius:20px;margin:2px;border:1px solid #f0c0c8;transition:all .2s;cursor:pointer}
-.itag:hover{background:var(--crimson);color:#fff}
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  position: sticky;
+  top: 76px;
+}
+.scard {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+.scard-head {
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--border);
+  color: var(--crimson-dark);
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 0.7rem 1.1rem;
+}
+.scard-body { padding: 1rem 1.1rem; }
+.contact-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  padding: 6px 0;
+  border-bottom: 1px dashed var(--border);
+}
+.contact-row:last-child { border-bottom: none; }
+.contact-row a { color: var(--ink-soft); word-break: break-all; }
+.contact-row a:hover { color: var(--crimson); }
+.copy-btn {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.copy-btn:hover { background: var(--crimson); color: #fff; border-color: var(--crimson); }
 
-/* ── MAIN ── */
-main{min-width:0}
-section{margin-bottom:2.75rem;scroll-margin-top:70px}
-.sec-head{display:flex;align-items:center;gap:.75rem;margin-bottom:1.4rem}
-.sec-head h2{font-size:1.25rem;font-weight:normal;color:var(--crimson-dark);font-family:'Georgia',serif;white-space:nowrap}
-.sec-line{flex:1;height:2px;background:linear-gradient(to right,var(--crimson),transparent)}
+.profile-list a {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--border);
+}
+.profile-list a:last-child { border-bottom: none; }
+.profile-list a:hover { color: var(--crimson); padding-left: 4px; }
+.profile-list a span.arrow { color: var(--gold); font-weight: bold; }
 
-/* ── ABOUT ── */
-.about-text{font-size:.94rem;line-height:1.9;margin-bottom:.85rem;color:var(--text)}
-.highlight{background:var(--white);border:1px solid var(--border);border-left:4px solid var(--crimson);border-radius:0 6px 6px 0;padding:1rem 1.2rem;margin:1.1rem 0;font-family:sans-serif;font-size:.875rem;color:var(--muted);box-shadow:var(--shadow)}
-.highlight strong{color:var(--crimson-dark);display:block;margin-bottom:.2rem}
+.method-pill {
+  display: inline-block;
+  background: var(--bg-subtle);
+  color: var(--ink-soft);
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 6px;
+  margin: 3px 2px;
+  border: 1px solid var(--border);
+}
 
-/* ── EDUCATION ── */
-.edu-grid{display:flex;flex-direction:column;gap:.85rem}
-.edu-card{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:1rem 1.2rem;display:grid;grid-template-columns:auto 1fr;gap:0 1rem;align-items:start;box-shadow:var(--shadow);transition:box-shadow .2s}
-.edu-card:hover{box-shadow:var(--shadow-hover)}
-.edu-year{font-family:sans-serif;font-size:12px;color:var(--white);background:var(--crimson);padding:3px 8px;border-radius:4px;white-space:nowrap;margin-top:3px}
-.edu-deg{font-weight:bold;font-size:.93rem;color:var(--text);margin-bottom:.15rem}
-.edu-inst{font-family:sans-serif;font-size:.83rem;color:var(--crimson);margin-bottom:.1rem}
-.edu-note{font-family:sans-serif;font-size:.8rem;color:var(--muted);font-style:italic}
-.iima-pill{display:inline-block;background:#7a1522;color:#fff;font-size:10px;font-family:sans-serif;padding:2px 7px;border-radius:3px;margin-left:6px;vertical-align:middle}
+.pipeline-item {
+  font-family: var(--font-sans);
+  font-size: 0.79rem;
+  color: var(--ink-soft);
+  line-height: 1.5;
+  padding-left: 12px;
+  border-left: 2px solid var(--gold);
+  margin-bottom: 0.75rem;
+}
+.pipeline-item:last-child { margin-bottom: 0; }
+.pipeline-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--gold);
+  letter-spacing: 0.5px;
+  display: block;
+}
 
-/* ── PUBLICATIONS & FILTERING ── */
-.pub-controls{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:.9rem 1rem;margin-bottom:1.2rem;box-shadow:var(--shadow)}
-.pub-search-row{display:flex;gap:.6rem;align-items:center;margin-bottom:.75rem}
-.pub-search{flex:1;font-family:sans-serif;font-size:.85rem;padding:.55rem .85rem;border:1px solid var(--border);border-radius:6px;background:var(--pearl);color:var(--text);outline:none;transition:border-color .2s}
-.pub-search:focus{border-color:#d97706;background:var(--white)}
-.pub-count{font-family:sans-serif;font-size:11.5px;color:var(--muted);white-space:nowrap}
-.pub-filters{display:flex;gap:6px;flex-wrap:wrap}
-.filter-btn{font-family:sans-serif;font-size:11.5px;padding:4px 12px;border-radius:20px;border:1px solid var(--border);background:var(--pearl);color:var(--muted);cursor:pointer;transition:all .2s}
-.filter-btn:hover,.filter-btn.active{background:#d97706;color:#fff;border-color:#d97706}
-.pub-item{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:1rem 1.2rem;margin-bottom:.75rem;box-shadow:var(--shadow);transition:box-shadow .2s}
-.pub-item:hover{box-shadow:var(--shadow-hover)}
-.pub-item.hidden{display:none}
-.pub-badges{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:.5rem}
-.badge{font-family:sans-serif;font-size:10.5px;font-weight:600;padding:2px 8px;border-radius:3px}
-.bq1{background:#fdeef0;color:#7a1522;border:1px solid #f0c0c8}
-.bq2{background:#fff3e0;color:#8b4513;border:1px solid #f0d5b0}
-.bq3{background:#fef9e0;color:#856404;border:1px solid #e8d888}
-.bq4{background:#f0f0f0;color:#555;border:1px solid #ddd}
-.bwos{background:#e8f0fe;color:#1a3a7b;border:1px solid #b0c8f5}
-.bsco{background:#e8f5e9;color:#1b5e20;border:1px solid #a0d0a8}
-.btopic{background:#f3e8ff;color:#6b21a8;border:1px solid #d8b4fe}
-.pub-title{font-size:.9rem;line-height:1.6;color:var(--text);margin-bottom:.45rem}
-.pub-journal{font-style:italic;color:var(--crimson-dark)}
-.pub-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.pub-doi,.copy-cite-btn{display:inline-flex;align-items:center;gap:4px;font-family:sans-serif;font-size:.76rem;color:var(--crimson);background:var(--crimson-pale);padding:3px 9px;border-radius:4px;border:1px solid #f0c0c8;cursor:pointer;transition:all .2s}
-.pub-doi:hover,.copy-cite-btn:hover{background:var(--crimson);color:#fff;text-decoration:none}
-.copy-cite-btn.copied{background:#1b5e20;color:#fff;border-color:#1b5e20}
-.no-results{display:none;text-align:center;padding:1.5rem;background:var(--white);border:1px dashed var(--border);border-radius:8px;font-family:sans-serif;font-size:.85rem;color:var(--muted)}
+/* ── MAIN CONTENT SECTIONS ── */
+main { min-width: 0; }
+section {
+  margin-bottom: 3.5rem;
+  scroll-margin-top: 80px;
+}
+.sec-head {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.65rem;
+}
+.sec-head h2 {
+  font-family: var(--font-serif);
+  font-size: 1.65rem;
+  font-weight: 500;
+  color: var(--crimson-dark);
+  letter-spacing: -0.2px;
+}
+.sec-sub {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-left: auto;
+}
 
-/* ── PEDAGOGY & CLASSROOM LABS ── */
-.labs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem}
-.lab-card{background:var(--white);border:1px solid var(--border);border-top:3px solid #0284c7;border-radius:8px;padding:1.05rem 1.1rem;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:space-between;transition:all .25s}
-.lab-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
-.lab-tag{font-family:sans-serif;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#0284c7;margin-bottom:.35rem}
-.lab-title{font-weight:bold;font-size:.92rem;color:var(--text);margin-bottom:.35rem}
-.lab-desc{font-family:sans-serif;font-size:.79rem;color:var(--muted);line-height:1.55;margin-bottom:.85rem}
-.lab-link{font-family:sans-serif;font-size:.78rem;font-weight:600;color:#0284c7;display:inline-flex;align-items:center;gap:4px}
-.lab-link:hover{color:#0369a1;text-decoration:underline}
+/* ── ABOUT & SPOTLIGHT CARDS ── */
+.about-lead {
+  font-size: 1.12rem;
+  line-height: 1.85;
+  color: var(--ink);
+  margin-bottom: 1rem;
+}
+.about-text {
+  font-size: 0.98rem;
+  line-height: 1.85;
+  color: var(--ink-soft);
+  margin-bottom: 1rem;
+}
+.highlight-banner {
+  background: linear-gradient(to right, var(--gold-tint), var(--bg-card));
+  border: 1px solid #E5D3B3;
+  border-left: 4px solid var(--gold);
+  border-radius: 10px;
+  padding: 1.1rem 1.35rem;
+  margin: 1.4rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.highlight-banner strong {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  color: var(--crimson-dark);
+  display: block;
+}
+.highlight-banner span {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+.highlight-badge {
+  background: var(--crimson);
+  color: #FFFDF9;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 11px;
+  border-radius: 999px;
+  letter-spacing: 0.4px;
+}
 
-/* ── EXPERIENCE ── */
-.exp-item{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:1.1rem 1.2rem;margin-bottom:.75rem;box-shadow:var(--shadow);transition:box-shadow .2s;border-left:4px solid var(--crimson)}
-.exp-item:hover{box-shadow:var(--shadow-hover)}
-.exp-top{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.5rem;margin-bottom:.25rem}
-.exp-role{font-weight:bold;font-size:.93rem}
-.exp-period{font-family:sans-serif;font-size:.8rem;color:var(--white);background:var(--crimson-soft);padding:2px 9px;border-radius:3px}
-.exp-org{font-family:sans-serif;font-size:.85rem;color:var(--crimson);margin-bottom:.3rem}
-.exp-courses{font-family:sans-serif;font-size:.82rem;color:var(--muted)}
+.spotlight-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.spotlight-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.2rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.spotlight-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+.spotlight-kicker {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--gold);
+  margin-bottom: 0.4rem;
+}
+.spotlight-title {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.35;
+  margin-bottom: 0.45rem;
+}
+.spotlight-desc {
+  font-family: var(--font-sans);
+  font-size: 0.79rem;
+  color: var(--muted);
+  line-height: 1.55;
+  margin-bottom: 0.85rem;
+}
+.spotlight-cta {
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--crimson);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.spotlight-cta:hover { color: var(--crimson-dark); text-decoration: underline; }
+
+/* ── INTERACTIVE LABS SHOWCASE ── */
+.labs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+.lab-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.lab-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+.lab-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+.lab-badge {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: var(--gold-tint);
+  color: #8A5314;
+  border: 1px solid #E5C896;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+.lab-title {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 0.35rem;
+}
+.lab-desc {
+  font-family: var(--font-sans);
+  font-size: 0.81rem;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+.lab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: var(--crimson-tint);
+  color: var(--crimson-dark);
+  border: 1px solid rgba(130, 23, 37, 0.22);
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 7px 14px;
+  border-radius: 7px;
+  align-self: flex-start;
+  cursor: pointer;
+}
+.lab-btn:hover {
+  background: var(--crimson);
+  color: #FFFDF9;
+}
+
+/* ── PUBLICATIONS & INTERACTIVE FILTERING ── */
+.pub-controls {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+.pub-search {
+  width: 100%;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--bg-warm);
+  color: var(--ink);
+  margin-bottom: 0.75rem;
+  outline: none;
+}
+.pub-search:focus { border-color: var(--crimson); background: #fff; }
+.pub-filters { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.filter-btn {
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 6px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-warm);
+  color: var(--ink-soft);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.filter-btn:hover, .filter-btn.active {
+  background: var(--crimson);
+  color: #FFFDF9;
+  border-color: var(--crimson);
+}
+.pub-count-label {
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  color: var(--muted);
+  margin-left: auto;
+}
+
+.pub-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--crimson);
+  border-radius: var(--radius);
+  padding: 1.15rem 1.3rem;
+  margin-bottom: 0.85rem;
+  box-shadow: var(--shadow-sm);
+}
+.pub-item:hover { box-shadow: var(--shadow-md); }
+.pub-item.hidden { display: none; }
+.pub-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 0.55rem; }
+.badge {
+  font-family: var(--font-sans);
+  font-size: 0.69rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+.bq1 { background: #FBE9EB; color: #7A1522; border: 1px solid #EABEC4; }
+.bq2 { background: #FDF3E3; color: #8A5314; border: 1px solid #EBD1A5; }
+.bq3 { background: #F5F2EB; color: #5C5346; border: 1px solid #DCD4C4; }
+.bq4 { background: #F2F2F2; color: #555; border: 1px solid #DDD; }
+.bwos { background: #EBF1FA; color: #1E427A; border: 1px solid #BDD0EE; }
+.bsco { background: #EAF5EE; color: #1B5932; border: 1px solid #B6DEC4; }
+.pub-title {
+  font-family: var(--font-serif);
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--ink);
+  margin-bottom: 0.55rem;
+}
+.pub-journal { font-style: italic; color: var(--crimson-dark); font-weight: 500; }
+.pub-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.pub-doi, .cite-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--crimson);
+  background: var(--crimson-tint);
+  border: 1px solid rgba(130, 23, 37, 0.18);
+  padding: 4px 11px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.pub-doi:hover, .cite-btn:hover { background: var(--crimson); color: #fff; }
+.cite-btn { background: var(--bg-subtle); color: var(--ink-soft); border-color: var(--border); }
+.cite-btn:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+.sub-sec-title {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--crimson-dark);
+  margin: 2.25rem 0 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px dashed var(--border-strong);
+}
+
+/* ── TEACHING & EXPERIENCE ── */
+.exp-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 1.15rem 1.3rem;
+  margin-bottom: 0.85rem;
+  box-shadow: var(--shadow-sm);
+}
+.exp-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+.exp-role { font-family: var(--font-serif); font-weight: 600; font-size: 1.04rem; color: var(--ink); }
+.exp-period {
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--crimson-dark);
+  background: var(--crimson-tint);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+.exp-org { font-family: var(--font-sans); font-size: 0.85rem; font-weight: 600; color: var(--crimson); margin-bottom: 0.35rem; }
+.exp-courses { font-family: var(--font-sans); font-size: 0.81rem; color: var(--muted); }
+
+/* ── CONFERENCES & TALKS ── */
+.conf-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+  box-shadow: var(--shadow-sm);
+}
+.conf-title { font-family: var(--font-serif); font-size: 0.98rem; font-weight: 500; color: var(--ink); margin-bottom: 0.3rem; line-height: 1.5; }
+.conf-venue { font-family: var(--font-sans); font-size: 0.79rem; color: var(--muted); }
+.conf-award {
+  display: inline-block;
+  background: var(--gold-tint);
+  color: #8A5314;
+  font-size: 0.7rem;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 4px;
+  margin-left: 6px;
+  border: 1px solid #E5C896;
+}
 
 /* ── PATENTS ── */
-.patent-card{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:1rem 1.2rem;margin-bottom:.75rem;display:grid;grid-template-columns:auto 1fr;gap:.75rem;align-items:center;box-shadow:var(--shadow);transition:box-shadow .2s}
-.patent-card:hover{box-shadow:var(--shadow-hover)}
-.patent-icon{width:42px;height:42px;background:var(--crimson-pale);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
-.patent-title{font-weight:bold;font-size:.88rem;color:var(--text);margin-bottom:.2rem}
-.patent-num{font-family:sans-serif;font-size:.78rem;color:var(--muted)}
+.patent-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.25rem;
+  margin-bottom: 0.85rem;
+  display: grid;
+  grid-template-columns: 46px 1fr;
+  gap: 1rem;
+  align-items: center;
+  box-shadow: var(--shadow-sm);
+}
+.patent-icon {
+  width: 46px;
+  height: 46px;
+  background: var(--gold-tint);
+  border: 1px solid #E5D3B3;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+.patent-title { font-family: var(--font-serif); font-weight: 600; font-size: 0.98rem; color: var(--ink); margin-bottom: 0.2rem; }
+.patent-num { font-family: var(--font-sans); font-size: 0.78rem; color: var(--muted); }
 
-/* ── CONFERENCES ── */
-.conf-card{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:.9rem 1.1rem;margin-bottom:.65rem;box-shadow:var(--shadow);transition:box-shadow .2s}
-.conf-card:hover{box-shadow:var(--shadow-hover)}
-.conf-title{font-size:.88rem;color:var(--text);margin-bottom:.3rem;line-height:1.55}
-.conf-venue{font-family:sans-serif;font-size:.78rem;color:var(--muted)}
-.conf-award{display:inline-block;background:#fef3c7;color:#92400e;font-size:10px;font-family:sans-serif;font-weight:700;padding:2px 8px;border-radius:3px;margin-left:6px;border:1px solid #f5d08a}
+/* ── EDUCATION ── */
+.edu-grid { display: flex; flex-direction: column; gap: 0.9rem; }
+.edu-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.3rem;
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 1rem;
+  align-items: start;
+  box-shadow: var(--shadow-sm);
+}
+.edu-year {
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--crimson-dark);
+  background: var(--crimson-tint);
+  border: 1px solid rgba(130, 23, 37, 0.2);
+  padding: 4px 8px;
+  border-radius: 6px;
+  text-align: center;
+}
+.edu-deg { font-family: var(--font-serif); font-weight: 600; font-size: 1.05rem; color: var(--ink); margin-bottom: 0.15rem; }
+.edu-inst { font-family: var(--font-sans); font-size: 0.84rem; font-weight: 500; color: var(--crimson); margin-bottom: 0.2rem; }
+.edu-note { font-family: var(--font-sans); font-size: 0.8rem; color: var(--muted); font-style: italic; }
+.iima-pill {
+  display: inline-block;
+  background: var(--gold);
+  color: #fff;
+  font-size: 0.68rem;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-left: 6px;
+}
 
 /* ── CONSULTING ── */
-.offer-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-bottom:1.5rem}
-.offer-card{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:1.1rem 1.2rem;box-shadow:var(--shadow);transition:all .25s;border-top:3px solid var(--crimson)}
-.offer-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
-.offer-card.c-teal{border-top-color:#0d9488}
-.offer-card.c-teal .offer-icon{color:#0d9488}
-.offer-card.c-amber{border-top-color:#d97706}
-.offer-card.c-amber .offer-icon{color:#d97706}
-.offer-card.c-indigo{border-top-color:#4338ca}
-.offer-card.c-indigo .offer-icon{color:#4338ca}
-.offer-card.c-rose{border-top-color:#be185d}
-.offer-card.c-rose .offer-icon{color:#be185d}
-.offer-group-label{font-family:sans-serif;font-size:11px;color:var(--crimson-dark);text-transform:uppercase;letter-spacing:.6px;font-weight:700;margin:1.3rem 0 .7rem}
-.offer-group-label:first-child{margin-top:0}
-.offer-group-label.c-teal{color:#0d9488}
-.offer-group-label.c-amber{color:#d97706}
-.offer-group-label.c-indigo{color:#4338ca}
-.offer-group-label.c-rose{color:#be185d}
-.offer-icon{font-size:1.5rem;margin-bottom:.5rem}
-.offer-title{font-weight:bold;font-size:.92rem;color:var(--text);margin-bottom:.35rem}
-.offer-desc{font-family:sans-serif;font-size:.8rem;color:var(--muted);line-height:1.6}
+.offer-group-label {
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+  margin: 1.5rem 0 0.75rem;
+}
+.offer-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-bottom: 1rem; }
+.offer-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--crimson);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.3rem;
+  box-shadow: var(--shadow-sm);
+}
+.offer-icon { font-size: 1.4rem; margin-bottom: 0.5rem; }
+.offer-title { font-family: var(--font-serif); font-weight: 600; font-size: 1.02rem; color: var(--ink); margin-bottom: 0.35rem; }
+.offer-desc { font-family: var(--font-sans); font-size: 0.81rem; color: var(--muted); line-height: 1.6; }
 
-/* ── SPARKLE ACCENTS PER TAB ── */
-#about .sec-line{background:linear-gradient(to right,var(--crimson),transparent)}
-#education .sec-line{background:linear-gradient(to right,#4338ca,transparent)}
-#education h2{color:#4338ca}
-#publications .sec-line{background:linear-gradient(to right,#d97706,transparent)}
-#publications h2{color:#d97706}
-#labs .sec-line{background:linear-gradient(to right,#0284c7,transparent)}
-#labs h2{color:#0284c7}
-#patents .sec-line{background:linear-gradient(to right,#0d9488,transparent)}
-#patents h2{color:#0d9488}
-#teaching .sec-line{background:linear-gradient(to right,#be185d,transparent)}
-#teaching h2{color:#be185d}
-#conferences .sec-line{background:linear-gradient(to right,#7c3aed,transparent)}
-#conferences h2{color:#7c3aed}
-#consulting .sec-line{background:linear-gradient(to right,#0d9488,#d97706,#4338ca,#be185d)}
-#contact .sec-line{background:linear-gradient(to right,var(--crimson),transparent)}
+/* ── CONTACT & CTA ── */
+.cta-box {
+  background: linear-gradient(135deg, var(--crimson-dark) 0%, var(--crimson) 100%);
+  border-radius: var(--radius);
+  padding: 1.85rem 1.75rem;
+  text-align: center;
+  color: #FFFDF9;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow-md);
+}
+.cta-box h3 { font-family: var(--font-serif); font-weight: 500; font-size: 1.35rem; margin-bottom: 0.45rem; }
+.cta-box p { font-family: var(--font-sans); font-size: 0.86rem; opacity: 0.88; max-width: 560px; margin: 0 auto 1.15rem; }
+.cta-btn {
+  display: inline-block;
+  background: #FFFDF9;
+  color: var(--crimson-dark);
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 0.86rem;
+  padding: 0.75rem 1.6rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.cta-btn:hover { background: var(--gold-tint); color: var(--crimson-dark); transform: translateY(-1px); }
 
-#education .edu-card{border-left:3px solid #4338ca}
-#publications .pub-item{border-left:3px solid #d97706}
-.patent-card{border-left:3px solid #0d9488}
-#teaching .exp-item{border-left:3px solid #be185d}
-.conf-card{border-left:3px solid #7c3aed}
+.contact-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.9rem; margin-bottom: 1.5rem; }
+.contact-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.1rem;
+  box-shadow: var(--shadow-sm);
+}
+.contact-lbl { font-family: var(--font-sans); font-size: 0.7rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 0.25rem; }
+.contact-val { font-family: var(--font-sans); font-size: 0.84rem; color: var(--ink); word-break: break-word; }
 
-/* ── FLIP-IN TRANSITION BETWEEN SECTIONS ── */
-section:not(.hero){opacity:0;transform:scaleY(0.97) translateY(20px);transform-origin:top center;transition:opacity 700ms ease, transform 700ms ease;will-change:transform,opacity}
-section:not(.hero).in-view{opacity:1;transform:scaleY(1) translateY(0)}
-section.hero{opacity:1;transform:none}
+/* ── CITATION MODAL & STYLE TABS ── */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(31, 29, 26, 0.58);
+  backdrop-filter: blur(3px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 500;
+  padding: 1rem;
+}
+.modal-backdrop.open { display: flex; }
+.modal-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  max-width: 600px;
+  width: 100%;
+  padding: 1.5rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+.modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem; }
+.modal-head h4 { font-family: var(--font-serif); font-size: 1.25rem; color: var(--crimson-dark); }
+.modal-close { background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--muted); line-height: 1; }
+.cite-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 0.9rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.75rem;
+}
+.cite-tab {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg-warm);
+  color: var(--ink-soft);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.cite-tab:hover { border-color: var(--crimson); color: var(--crimson); }
+.cite-tab.active {
+  background: var(--crimson);
+  color: #FFFDF9;
+  border-color: var(--crimson);
+}
+.cite-style-note {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-bottom: 0.4rem;
+}
+.cite-box {
+  background: var(--bg-warm);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem;
+  font-family: var(--font-serif);
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--ink);
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin-bottom: 1rem;
+}
 
-/* ── CONTACT & EMBEDDED INQUIRY FORM ── */
-.inquiry-box{background:var(--white);border:1px solid var(--border);border-top:4px solid var(--crimson);border-radius:10px;padding:1.4rem 1.5rem;margin-bottom:1.25rem;box-shadow:var(--shadow)}
-.inquiry-box h3{font-family:'Georgia',serif;font-weight:normal;font-size:1.12rem;color:var(--crimson-dark);margin-bottom:.25rem}
-.inquiry-box p{font-family:sans-serif;font-size:.83rem;color:var(--muted);margin-bottom:1rem}
-.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.75rem;margin-bottom:.75rem}
-.form-field{display:flex;flex-direction:column;gap:4px}
-.form-field.full{grid-column:1 / -1}
-.form-field label{font-family:sans-serif;font-size:11px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
-.form-field input,.form-field select,.form-field textarea{font-family:sans-serif;font-size:.85rem;padding:.55rem .75rem;border:1px solid var(--border);border-radius:6px;background:var(--pearl);color:var(--text);outline:none;transition:border-color .2s}
-.form-field input:focus,.form-field select:focus,.form-field textarea:focus{border-color:var(--crimson);background:var(--white)}
-.form-submit{background:var(--crimson);color:#fff;font-family:sans-serif;font-weight:600;font-size:.88rem;padding:.65rem 1.4rem;border:none;border-radius:6px;cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:6px}
-.form-submit:hover{background:var(--crimson-dark);transform:translateY(-1px)}
-.form-status{font-family:sans-serif;font-size:.82rem;margin-top:.65rem;display:none}
+footer {
+  background: var(--crimson-dark);
+  color: rgba(255, 253, 249, 0.72);
+  text-align: center;
+  padding: 2rem 1.5rem;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  line-height: 1.8;
+}
+footer a { color: #F7DFB9; }
 
-.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.85rem;margin-bottom:1.5rem}
-.contact-card{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:1rem;text-align:center;box-shadow:var(--shadow);transition:box-shadow .2s}
-.contact-card:hover{box-shadow:var(--shadow-hover)}
-.contact-icon{font-size:1.4rem;margin-bottom:.35rem}
-.contact-lbl{font-family:sans-serif;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin-bottom:.2rem}
-.contact-val{font-family:sans-serif;font-size:.82rem;color:var(--crimson);word-break:break-all}
-.profile-buttons{display:flex;flex-wrap:wrap;gap:.6rem}
-.profile-btn{background:var(--crimson);color:#fff;font-family:sans-serif;font-size:12.5px;padding:8px 18px;border-radius:6px;transition:all .2s;display:inline-block}
-.profile-btn:hover{background:var(--crimson-dark);text-decoration:none;transform:translateY(-1px)}
-
-footer{background:var(--crimson-dark);color:rgba(255,255,255,.7);text-align:center;padding:1.5rem;font-family:sans-serif;font-size:12px}
-footer a{color:rgba(255,255,255,.85)}
-
-@media(max-width:780px){
-  .page{grid-template-columns:1fr}
-  .sidebar{position:static}
-  .stats-wrap{grid-template-columns:repeat(3,1fr)}
-  .hero-wrap{flex-direction:column;text-align:center;gap:1.25rem}
-  .hero-links,.hero-tags{justify-content:center}
-  .hero-photo{width:96px;height:96px;display:block}
-  .labs-grid,.offer-grid,.contact-grid,.form-grid{grid-template-columns:1fr}
-  .nav-links a{font-size:11px;padding:5px 8px}
+@media (max-width: 860px) {
+  .page { grid-template-columns: 1fr; gap: 2rem; }
+  .sidebar { position: static; }
+  .spotlight-grid, .labs-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 680px) {
+  .nav-wrap { flex-direction: column; align-items: flex-start; padding: 0.5rem 1rem; }
+  .nav-links { width: 100%; }
+  .stats-wrap { grid-template-columns: repeat(3, 1fr); }
+  .hero-wrap { grid-template-columns: 1fr; text-align: center; justify-items: center; gap: 1.5rem; }
+  .hero-photo-frame, .hero-photo { width: 124px; height: 124px; }
+  .hero-text h1 { font-size: 2.05rem; }
+  .hero-links, .hero-tags { justify-content: center; }
+  .offer-grid, .contact-grid { grid-template-columns: 1fr; }
 }
 </style>
 </head>
@@ -248,15 +1013,18 @@ footer a{color:rgba(255,255,255,.85)}
 <!-- NAVBAR -->
 <nav>
   <div class="nav-wrap">
-    <span class="nav-logo">Om Jee Gupta</span>
-    <div class="nav-links">
+    <a href="#top" class="nav-brand">
+      <span class="nav-monogram">OG</span>
+      <span>Dr. Om Jee Gupta</span>
+    </a>
+    <div class="nav-links" id="navLinks">
       <a href="#about">About</a>
-      <a href="#education">Education</a>
+      <a href="#labs">Teaching Labs</a>
       <a href="#publications">Research</a>
-      <a href="#labs">Classroom Labs</a>
       <a href="#teaching">Teaching</a>
-      <a href="#conferences">Talks</a>
+      <a href="#conferences">Talks &amp; MDP</a>
       <a href="#patents">Patents</a>
+      <a href="#education">Education</a>
       <a href="#consulting">Consulting</a>
       <a href="#contact">Contact</a>
     </div>
@@ -264,96 +1032,119 @@ footer a{color:rgba(255,255,255,.85)}
 </nav>
 
 <!-- HERO -->
-<section class="hero">
+<header class="hero" id="top">
   <div class="hero-wrap">
-    <div class="hero-photo"><img src="https://omjeesoe-stack.github.io/Website_Personal_Om/Om_Photo.jpg" alt="Om Jee Gupta"></div>
+    <div class="hero-photo-frame">
+      <div class="hero-photo">
+        <img src="Om_Photo.jpg" alt="Dr. Om Jee Gupta" onerror="this.onerror=null;this.src='https://omjeesoe-stack.github.io/Website_Personal_Om/Om_Photo.jpg'">
+      </div>
+    </div>
     <div class="hero-text">
-      <h1>Om Jee Gupta</h1>
-      <div class="role">Assistant Professor of Marketing</div>
-      <div class="inst">Jaipuria Institute of Management, Lucknow &nbsp;·&nbsp; Ph.D., BHU (2021) &nbsp;·&nbsp; IIMA Alumni</div>
-      <div class="inst" style="margin-top:.2rem;opacity:.88">Chairperson, Centre for Learning and Teaching Advancement (CLTA)</div>
+      <div class="hero-eyebrow">Marketing Scholar &nbsp;·&nbsp; Experiential Educator &nbsp;·&nbsp; Chair, CLTA</div>
+      <h1>Dr. Om Jee Gupta</h1>
+      <div class="hero-role">Assistant Professor of Marketing</div>
+      <div class="hero-inst">Jaipuria Institute of Management, Lucknow &nbsp;·&nbsp; Ph.D., Banaras Hindu University &nbsp;·&nbsp; IIM Ahmedabad Alumni (46th FDP)</div>
       <div class="hero-tags">
-        <span class="hero-tag">Consumer Behaviour</span>
-        <span class="hero-tag">Healthcare Marketing</span>
-        <span class="hero-tag">Management Education</span>
+        <span class="hero-tag">Consumer Psychology</span>
+        <span class="hero-tag">Healthcare &amp; Digital Adoption</span>
+        <span class="hero-tag">Experiential Management Pedagogy</span>
         <span class="hero-tag">SEM · CFA · PLS-SEM</span>
       </div>
       <div class="hero-links">
-        <a class="hero-link cv-btn" href="Om_Jee_Gupta_CV.pdf" target="_blank">&#128196; Download CV</a>
-        <a class="hero-link" href="https://www.linkedin.com/in/dr-om-jee-gupta-8169b152/" target="_blank">&#128101; LinkedIn</a>
-        <a class="hero-link" href="https://www.jaipuria.ac.in/faculty/om-jee-gupta/" target="_blank">&#127979; Faculty Page</a>
-        <a class="hero-link" href="https://scholar.google.com/citations?user=wVKD69gAAAAJ&hl=en" target="_blank">&#127891; Scholar</a>
-        <a class="hero-link" href="https://www.scopus.com/authid/detail.uri?authorId=57211579936" target="_blank">&#128218; Scopus</a>
-        <a class="hero-link" href="https://www.researchgate.net/profile/Om-Gupta-7" target="_blank">&#128269; ResearchGate</a>
-        <a class="hero-link" href="https://www.linkedin.com/company/108381125/" target="_blank">&#127979; CLTA</a>
-        <a class="hero-link" href="https://www.youtube.com/@omjeegupta7" target="_blank">&#127910; YouTube</a>
+        <a class="hero-link cv-primary" href="Om_Jee_Gupta_CV.pdf" target="_blank" rel="noopener noreferrer">📥 Download CV</a>
+        <a class="hero-link" href="https://scholar.google.com/citations?user=wVKD69gAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">🎓 Google Scholar</a>
+        <a class="hero-link" href="https://www.scopus.com/authid/detail.uri?authorId=57211579936" target="_blank" rel="noopener noreferrer">📄 Scopus</a>
+        <a class="hero-link" href="https://www.researchgate.net/profile/Om-Gupta-7" target="_blank" rel="noopener noreferrer">🔬 ResearchGate</a>
+        <a class="hero-link" href="https://www.linkedin.com/in/dr-om-jee-gupta-8169b152/" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a>
+        <a class="hero-link" href="https://www.jaipuria.ac.in/faculty/om-jee-gupta/" target="_blank" rel="noopener noreferrer">🏛 Jaipuria Faculty</a>
+        <a class="hero-link" href="https://www.youtube.com/@omjeegupta7" target="_blank" rel="noopener noreferrer">▶ YouTube</a>
       </div>
     </div>
   </div>
-</section>
+</header>
 
-<!-- STATS -->
+<!-- IMPACT METRICS -->
 <div class="stats">
   <div class="stats-wrap">
-    <div class="stat"><div class="stat-n">12+</div><div class="stat-l">Yrs Total Experience</div></div>
-    <div class="stat"><div class="stat-n">17</div><div class="stat-l">Journal Papers</div></div>
-    <div class="stat"><div class="stat-n">7</div><div class="stat-l">Book Chapters</div></div>
-    <div class="stat"><div class="stat-n">3</div><div class="stat-l">Patents</div></div>
-    <div class="stat"><div class="stat-n" id="live-citations">2×</div><div class="stat-l" id="live-citations-lbl">Best Paper Award</div></div>
+    <div class="stat"><div class="stat-n">12+</div><div class="stat-l">Years Experience</div></div>
+    <div class="stat"><div class="stat-n">20</div><div class="stat-l">Journal Articles</div></div>
+    <div class="stat"><div class="stat-n">7</div><div class="stat-l">Books &amp; Chapters</div></div>
+    <div class="stat"><div class="stat-n">3</div><div class="stat-l">Published Patents</div></div>
+    <div class="stat"><div class="stat-n">2×</div><div class="stat-l">Best Paper Awards</div></div>
     <div class="stat"><div class="stat-n">IIM-A</div><div class="stat-l">46th FDP Alumni</div></div>
   </div>
 </div>
 
-<!-- PAGE BODY -->
+<!-- MAIN WORKSPACE -->
 <div class="page">
 
   <!-- SIDEBAR -->
   <aside class="sidebar">
     <div class="scard">
-      <div class="scard-head">Contact</div>
+      <div class="scard-head">Direct Contact</div>
       <div class="scard-body">
-        <span>📧 <a href="mailto:omjee.soe@hotmail.com" style="display:inline">omjee.soe@hotmail.com</a></span>
-        <span>📧 <a href="mailto:om.bhu@zohomail.in" style="display:inline">om.bhu@zohomail.in</a></span>
-        <span>📧 <a href="mailto:omjee.gupta@jaipuria.ac.in" style="display:inline">omjee.gupta@jaipuria.ac.in</a></span>
-        <span style="margin-top:.4rem">📱 +91-971 322 9886</span>
-        <span>📍 Lucknow, India</span>
+        <div class="contact-row">
+          <a href="mailto:omjee.gupta@jaipuria.ac.in">omjee.gupta@jaipuria.ac.in</a>
+          <button type="button" class="copy-btn" data-copy="omjee.gupta@jaipuria.ac.in">Copy</button>
+        </div>
+        <div class="contact-row">
+          <a href="mailto:omjee.soe@hotmail.com">omjee.soe@hotmail.com</a>
+          <button type="button" class="copy-btn" data-copy="omjee.soe@hotmail.com">Copy</button>
+        </div>
+        <div class="contact-row">
+          <a href="mailto:om.bhu@zohomail.in">om.bhu@zohomail.in</a>
+          <button type="button" class="copy-btn" data-copy="om.bhu@zohomail.in">Copy</button>
+        </div>
+        <div class="contact-row">
+          <span>📱 +91-971 322 9886</span>
+        </div>
+        <div class="contact-row">
+          <span>📍 Lucknow, UP, India</span>
+        </div>
       </div>
     </div>
 
     <div class="scard">
-      <div class="scard-head">Academic Profiles</div>
-      <div class="scard-body">
-        <a href="https://www.linkedin.com/in/dr-om-jee-gupta-8169b152/" target="_blank">LinkedIn</a>
-        <a href="https://www.jaipuria.ac.in/faculty/om-jee-gupta/" target="_blank">Jaipuria Faculty Page</a>
-        <a href="https://www.researchgate.net/profile/Om-Gupta-7" target="_blank">ResearchGate</a>
-        <a href="https://scholar.google.com/citations?user=wVKD69gAAAAJ&hl=en" target="_blank">Google Scholar</a>
-        <a href="https://www.scopus.com/authid/detail.uri?authorId=57211579936" target="_blank">Scopus Author Profile</a>
-        <a href="https://www.linkedin.com/company/108381125/" target="_blank">CLTA — Centre for Learning and Teaching Advancement</a>
-        <a href="https://www.youtube.com/@omjeegupta7" target="_blank">YouTube Channel</a>
+      <div class="scard-head">Academic &amp; Leadership</div>
+      <div class="scard-body profile-list">
+        <a href="https://scholar.google.com/citations?user=wVKD69gAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar <span class="arrow">↗</span></a>
+        <a href="https://www.scopus.com/authid/detail.uri?authorId=57211579936" target="_blank" rel="noopener noreferrer">Scopus Author ID <span class="arrow">↗</span></a>
+        <a href="https://www.researchgate.net/profile/Om-Gupta-7" target="_blank" rel="noopener noreferrer">ResearchGate <span class="arrow">↗</span></a>
+        <a href="https://www.linkedin.com/in/dr-om-jee-gupta-8169b152/" target="_blank" rel="noopener noreferrer">LinkedIn Profile <span class="arrow">↗</span></a>
+        <a href="https://www.linkedin.com/company/108381125/" target="_blank" rel="noopener noreferrer">CLTA (Chairperson) <span class="arrow">↗</span></a>
+        <a href="https://www.youtube.com/@omjeegupta7" target="_blank" rel="noopener noreferrer">YouTube Lectures <span class="arrow">↗</span></a>
       </div>
     </div>
 
     <div class="scard">
-      <div class="scard-head">Research Interests</div>
-      <div class="scard-body" style="padding-top:.7rem">
-        <span class="itag" onclick="quickTopicFilter('Consumer')">Consumer Behaviour</span>
-        <span class="itag" onclick="quickTopicFilter('Healthcare')">Healthcare Marketing</span>
-        <span class="itag" onclick="quickTopicFilter('Education')">Management Education</span>
-        <span class="itag" onclick="quickTopicFilter('Chinese')">Chinese Products</span>
-        <span class="itag" onclick="quickTopicFilter('Metaverse')">Digital &amp; Metaverse</span>
-        <span class="itag" onclick="quickTopicFilter('India')">Indian Ethos</span>
+      <div class="scard-head">Current Research Focus</div>
+      <div class="scard-body">
+        <div class="pipeline-item">
+          <span class="pipeline-tag">Digital Ethics</span>
+          Dark patterns, algorithmic nudges, and user manipulation on social feeds.
+        </div>
+        <div class="pipeline-item">
+          <span class="pipeline-tag">Retail &amp; Q-Commerce</span>
+          Instant-delivery wellbeing effects and AR-driven fashion consumption.
+        </div>
+        <div class="pipeline-item">
+          <span class="pipeline-tag">Pedagogical Innovation</span>
+          AI-assisted classroom simulations &amp; Gen-Z management education standards.
+        </div>
       </div>
     </div>
 
     <div class="scard">
-      <div class="scard-head">Methods &amp; Tools</div>
+      <div class="scard-head">Methods &amp; Toolkit</div>
       <div class="scard-body">
-        <span>SEM · CFA · PLS-SEM</span>
-        <span>SPSS · AMOS · R-Studio</span>
-        <span>Bibliometric &amp; STM</span>
-        <span>Scale Development</span>
-        <span>Grounded Theory</span>
-        <span>Mixed Methods</span>
+        <span class="method-pill">CB-SEM (AMOS)</span>
+        <span class="method-pill">PLS-SEM</span>
+        <span class="method-pill">EFA / CFA</span>
+        <span class="method-pill">R-Studio</span>
+        <span class="method-pill">SPSS</span>
+        <span class="method-pill">Scale Development</span>
+        <span class="method-pill">Bibliometrics</span>
+        <span class="method-pill">Mixed Methods</span>
       </div>
     </div>
   </aside>
@@ -363,298 +1154,441 @@ footer a{color:rgba(255,255,255,.85)}
 
     <!-- ABOUT -->
     <section id="about">
-      <div class="sec-head"><h2>About</h2><div class="sec-line"></div></div>
-      <p class="about-text">I am an Assistant Professor of Marketing at the Jaipuria Institute of Management, Lucknow (since January 2023). I hold a Ph.D. in Marketing from Banaras Hindu University and an MBA in International Business from Devi Ahilya Vishwavidyalaya. I am a proud alumnus of the <strong>46th Faculty Development Programme at IIM Ahmedabad</strong> (April–May 2026).</p>
-      <p class="about-text">My research centres on consumer behaviour, healthcare marketing, and management education, employing structural equation modelling, CFA, PLS-SEM, and qualitative methods. My work appears in <em>Journal of Health Organization and Management</em>, <em>International Journal of Management Education</em>, <em>International Journal of Quality and Service Sciences</em>, and other Scopus Q1–Q2 journals.</p>
-      <div class="highlight">
-        <strong>🏛 IIMA Alumni — 46th FDP in Pedagogy &amp; Research Methods</strong>
-        Indian Institute of Management Ahmedabad &nbsp;·&nbsp; April 7 – May 21, 2026
+      <div class="sec-head">
+        <h2>About &amp; Scholarly Vision</h2>
+        <span class="sec-sub">Lucknow, India</span>
       </div>
-      <p class="about-text">I serve as a member of the <strong>AIDEDU ERASMUS+ EU Project</strong> (2023–ongoing), an international initiative on inclusive digitized education, with visits to institutions in Nepal and Spain. I also conduct Management Development Programmes for organisations including BPCL, IOCL, and Annpurna Finance.</p>
+      <p class="about-lead">I am an Assistant Professor of Marketing at the <strong>Jaipuria Institute of Management, Lucknow</strong>, where I also serve as <strong>Chairperson of the Centre for Learning and Teaching Advancement (CLTA)</strong>.</p>
+      <p class="about-text">Holding a Ph.D. in Marketing from <strong>Banaras Hindu University</strong> and an MBA in International Business from Devi Ahilya Vishwavidyalaya, my work sits at the intersection of <em>consumer psychology, digital healthcare adoption, ethical social media design,</em> and <em>experiential management pedagogy</em>. My research is published across leading Scopus Q1–Q2 and ABDC-ranked journals, including the <em>Journal of Health Organization and Management</em>, <em>International Journal of Management Education</em>, and <em>International Journal of Quality and Service Sciences</em>.</p>
+
+      <div class="highlight-banner">
+        <div>
+          <strong>🏛 Indian Institute of Management Ahmedabad — 46th FDP Alumni</strong>
+          <span>Faculty Development Programme in Pedagogy &amp; Research Methods (April 7 – May 21, 2026)</span>
+        </div>
+        <span class="highlight-badge">IIMA Alumni</span>
+      </div>
+
+      <p class="about-text">Beyond empirical research, I actively bridge academic theory with practice: I represent JIM Lucknow in the <strong>AIDEDU ERASMUS+ EU Project</strong> on accessible, inclusive digitized education (collaborating with partner universities in Spain and Nepal) and lead executive Management Development Programmes (MDPs) for industry leaders including <strong>BPCL, IOCL, and Annpurna Finance</strong>.</p>
+
+      <!-- THOUGHT LEADERSHIP HIGHLIGHTS -->
+      <div class="spotlight-grid">
+        <div class="spotlight-card">
+          <div>
+            <div class="spotlight-kicker">Featured Inquiry · 2026</div>
+            <div class="spotlight-title">Dark Patterns &amp; Social Media Manipulation</div>
+            <div class="spotlight-desc">Examining deceptive UI nudges and psychological manipulation in social feeds (<em>Asian Journal of Business Ethics</em>).</div>
+          </div>
+          <a href="#publications" class="spotlight-cta">Explore Paper →</a>
+        </div>
+        <div class="spotlight-card">
+          <div>
+            <div class="spotlight-kicker">Healthcare &amp; AI · 2024–26</div>
+            <div class="spotlight-title">Trust in Digital &amp; AI Healthcare</div>
+            <div class="spotlight-desc">Investigating e-health app adoption, hospital SERVQUAL image, and Shingo AI operational excellence.</div>
+          </div>
+          <a href="#publications" class="spotlight-cta">View Healthcare Studies →</a>
+        </div>
+        <div class="spotlight-card">
+          <div>
+            <div class="spotlight-kicker">Pedagogy &amp; CLTA</div>
+            <div class="spotlight-title">Experiential Classroom Labs</div>
+            <div class="spotlight-desc">Interactive MBA marketing simulations, live perceptual mapping apps, and R-Studio analytics labs.</div>
+          </div>
+          <a href="#labs" class="spotlight-cta">Try Live Simulations →</a>
+        </div>
+      </div>
     </section>
 
-    <!-- EDUCATION -->
-    <section id="education">
-      <div class="sec-head"><h2>Education &amp; Credentials</h2><div class="sec-line"></div></div>
-      <div class="edu-grid">
-        <div class="edu-card">
-          <span class="edu-year">2021</span>
+    <!-- INTERACTIVE TEACHING LABS & SIMULATIONS -->
+    <section id="labs">
+      <div class="sec-head">
+        <h2>Experiential Classroom Labs &amp; Simulations</h2>
+        <span class="sec-sub">Interactive Pedagogy Tools</span>
+      </div>
+      <p class="about-text">I design and deploy interactive web applications and simulation games to turn abstract consumer behaviour and marketing strategy frameworks into live classroom experiments.</p>
+
+      <div class="labs-grid">
+        <div class="lab-card">
           <div>
-            <div class="edu-deg">Ph.D. in Marketing</div>
-            <div class="edu-inst">Banaras Hindu University — Institute of Management Studies</div>
-            <div class="edu-note">Dissertation: "Impact of Chinese Products on Consumer Purchase Intention"</div>
+            <div class="lab-header">
+              <span class="lab-badge">MBA Strategy Simulation</span>
+            </div>
+            <div class="lab-title">The CMO Dilemma — India Edition</div>
+            <div class="lab-desc">A high-stakes ₹50 Lakh virtual marketing budget simulation featuring Indian generational segments, market research procurement, P&amp;L shock events, and automated rubric grading.</div>
           </div>
+          <a class="lab-btn" href="https://github.com/omjeesoe-stack" target="_blank" rel="noopener noreferrer">Launch Simulation ↗</a>
         </div>
-        <div class="edu-card">
-          <span class="edu-year">2026</span>
+
+        <div class="lab-card">
           <div>
-            <div class="edu-deg">Faculty Development Programme — Pedagogy &amp; Research Methods <span class="iima-pill">IIMA Alumni</span></div>
-            <div class="edu-inst">Indian Institute of Management, Ahmedabad — 46th FDP</div>
-            <div class="edu-note">April 7 – May 21, 2026</div>
+            <div class="lab-header">
+              <span class="lab-badge">Live Classroom Analytics</span>
+            </div>
+            <div class="lab-title">Live Brand Perceptual Map</div>
+            <div class="lab-desc">Real-time student polling and scatter-plot positioning engine allowing 60+ students to map competing smartphone and retail brands across price–quality dimensions live in class.</div>
           </div>
+          <a class="lab-btn" href="https://github.com/omjeesoe-stack" target="_blank" rel="noopener noreferrer">Open Perceptual Map ↗</a>
         </div>
-        <div class="edu-card">
-          <span class="edu-year">2012</span>
+
+        <div class="lab-card">
           <div>
-            <div class="edu-deg">MBA, International Business</div>
-            <div class="edu-inst">Devi Ahilya Vishwavidyalaya — School of Economics</div>
+            <div class="lab-header">
+              <span class="lab-badge">War Room Pedagogy</span>
+            </div>
+            <div class="lab-title">STRATOPS: The Marketing War Room</div>
+            <div class="lab-desc">Competitive STP and marketing mix decision lab built for PGDM cohorts, integrating live cohort leaderboards and comparative strategy diagnostics.</div>
           </div>
+          <a class="lab-btn" href="https://github.com/omjeesoe-stack" target="_blank" rel="noopener noreferrer">Enter War Room ↗</a>
         </div>
-        <div class="edu-card">
-          <span class="edu-year">2009</span>
+
+        <div class="lab-card">
           <div>
-            <div class="edu-deg">BA — Economics &amp; Sociology</div>
-            <div class="edu-inst">VBS Purvanchal University, KBPG College</div>
+            <div class="lab-header">
+              <span class="lab-badge">Scholarly Research Utility</span>
+            </div>
+            <div class="lab-title">JournalScope — Indexing &amp; Quartile Verifier</div>
+            <div class="lab-desc">Academic publication decision utility built for doctoral scholars and faculty to cross-check Scopus quartiles, ABDC rankings, and Web of Science indexing.</div>
           </div>
-        </div>
-        <div class="edu-card">
-          <span class="edu-year">2013</span>
-          <div>
-            <div class="edu-deg">UGC NET Qualified — Management</div>
-            <div class="edu-inst">National Eligibility Test</div>
-          </div>
+          <a class="lab-btn" href="https://github.com/omjeesoe-stack" target="_blank" rel="noopener noreferrer">Launch JournalScope ↗</a>
         </div>
       </div>
     </section>
 
     <!-- PUBLICATIONS -->
     <section id="publications">
-      <div class="sec-head"><h2>Research &amp; Publications</h2><div class="sec-line"></div></div>
+      <div class="sec-head">
+        <h2>Research &amp; Publications</h2>
+        <span class="sec-sub">Peer-Reviewed Articles &amp; Books</span>
+      </div>
 
-      <!-- Interactive Filter & Search Controls -->
       <div class="pub-controls">
-        <div class="pub-search-row">
-          <input type="text" id="pubSearch" class="pub-search" placeholder="Search papers by keyword, co-author, journal, or year (e.g., Metaverse, Healthcare, 2026)...">
-          <span class="pub-count" id="pubCount">Showing all</span>
-        </div>
+        <input type="text" id="pubSearch" class="pub-search" placeholder="Search by title, journal, co-author, or topic (e.g., healthcare, Gen Z, dark patterns, 2026)...">
         <div class="pub-filters" id="pubFilters">
-          <button class="filter-btn active" data-filter="all">All Works</button>
-          <button class="filter-btn" data-filter="q1">Scopus Q1</button>
-          <button class="filter-btn" data-filter="abdc-b">ABDC-B</button>
-          <button class="filter-btn" data-filter="recent">2025–2026</button>
-          <button class="filter-btn" data-filter="healthcare">Healthcare</button>
-          <button class="filter-btn" data-filter="consumer">Consumer Behaviour</button>
-          <button class="filter-btn" data-filter="education">Education</button>
+          <button type="button" class="filter-btn active" data-filter="all">All Papers (19)</button>
+          <button type="button" class="filter-btn" data-filter="q1">Scopus Q1</button>
+          <button type="button" class="filter-btn" data-filter="abdc">ABDC-B</button>
+          <button type="button" class="filter-btn" data-filter="recent">2025–2026</button>
+          <button type="button" class="filter-btn" data-filter="healthcare">Healthcare</button>
+          <button type="button" class="filter-btn" data-filter="education">Education &amp; Tech</button>
+          <span class="pub-count-label" id="pubCount">Showing 19 articles</span>
         </div>
       </div>
 
       <div id="pubList">
-        <div class="pub-item" data-tags="recent education">
-          <div class="pub-badges"><span class="badge bq2">Scopus Q2</span><span class="badge btopic">Education</span></div>
+        <div class="pub-item" data-tags="q1 recent consumer"
+             data-authors="Rai, P.; Gupta, O. J.; Darda, P.; Sharma, K."
+             data-year="2026"
+             data-title="Exploring Consumer Psychology and Purchase Intent for Newly Arrived Apparel in Retail Establishments: A Gender-Moderated Study"
+             data-journal="International Journal of Fashion Design, Technology and Education"
+             data-vol="" data-issue="" data-pages="1-15"
+             data-doi="10.1080/17543266.2026.2758109"
+             data-url="https://doi.org/10.1080/17543266.2026.2758109">
+          <div class="pub-badges"><span class="badge bq1">Scopus Q1</span><span class="badge bwos">Web of Science</span></div>
+          <div class="pub-title">Rai, P., Gupta, O. J., Darda, P. &amp; Sharma, K. (2026). Exploring Consumer Psychology and Purchase Intent for Newly Arrived Apparel in Retail Establishments: A Gender-Moderated Study. <span class="pub-journal">International Journal of Fashion Design, Technology and Education,</span> 1–15.</div>
+          <div class="pub-actions">
+            <a class="pub-doi" href="https://doi.org/10.1080/17543266.2026.2758109" target="_blank" rel="noopener noreferrer">DOI: 10.1080/17543266.2026.2758109 ↗</a>
+            <button type="button" class="cite-btn">Cite</button>
+          </div>
+        </div>
+
+        <div class="pub-item" data-tags="recent consumer"
+             data-authors="Gupta, O. J.; Patra, S. K.; Parihar, S. S.; Mishra, M. K.; Jurayeva, S.; Mirzakhmedov, M.; Kanan, M.; Al-Sartawi, A. M. A. M."
+             data-year="2026"
+             data-title="Harnessing Influencing Power: Moderating Effect of Content Quality on Intention and Behaviour for Gen Z’s Green Cosmetic Purchases"
+             data-journal="International Journal of Operations and Quantitative Management"
+             data-vol="32" data-issue="1" data-pages="305-323"
+             data-doi=""
+             data-url="https://submissions.ijoqm.org/index.php/ijoqm/article/view/670">
+          <div class="pub-badges"><span class="badge bq3">Scopus Q3</span><span class="badge bq4">ABDC-C</span></div>
+          <div class="pub-title">Gupta, O. J., Patra, S. K., Parihar, S. S., Mishra, M. K., Jurayeva, S., Mirzakhmedov, M., Kanan, M. &amp; Al-Sartawi, A. M. A. M. (2026). Harnessing Influencing Power: Moderating Effect of Content Quality on Intention and Behaviour for Gen Z’s Green Cosmetic Purchases. <span class="pub-journal">International Journal of Operations and Quantitative Management, 32</span>(1), 305–323.</div>
+          <div class="pub-actions">
+            <a class="pub-doi" href="https://submissions.ijoqm.org/index.php/ijoqm/article/view/670" target="_blank" rel="noopener noreferrer">Article Link ↗</a>
+            <button type="button" class="cite-btn">Cite</button>
+          </div>
+        </div>
+
+        <div class="pub-item" data-tags="recent healthcare education"
+             data-authors="Yadav, S.; Gupta, O. J.; Mishra, V."
+             data-year="2026"
+             data-title="Operational Excellence in Healthcare through Artificial Intelligence: A Shingo Framework Perspective"
+             data-journal="Issues in Information Systems"
+             data-vol="27" data-issue="1" data-pages="572-587"
+             data-doi="10.48009/1_iis_2026_139"
+             data-url="https://doi.org/10.48009/1_iis_2026_139">
+          <div class="pub-badges"><span class="badge bq4">Scopus Q4</span></div>
+          <div class="pub-title">Yadav, S., Gupta, O. J. &amp; Mishra, V. (2026). Operational Excellence in Healthcare through Artificial Intelligence: A Shingo Framework Perspective. <span class="pub-journal">Issues in Information Systems, 27</span>(1), 572–587.</div>
+          <div class="pub-actions">
+            <a class="pub-doi" href="https://doi.org/10.48009/1_iis_2026_139" target="_blank" rel="noopener noreferrer">DOI: 10.48009/1_iis_2026_139 ↗</a>
+            <button type="button" class="cite-btn">Cite</button>
+          </div>
+        </div>
+
+        <div class="pub-item" data-tags="q1 recent education"
+             data-authors="Gupta, O. J.; Bariar, S."
+             data-year="2026"
+             data-title="Generation Z and Quality Standards in Management Education: Developing a Tri-Dimensional Scale for Excellence"
+             data-journal="International Journal of Educational Reform"
+             data-vol="" data-issue="" data-pages=""
+             data-doi="10.1177/10567879261472821"
+             data-url="https://doi.org/10.1177/10567879261472821">
+          <div class="pub-badges"><span class="badge bq1">Scopus Q1</span></div>
           <div class="pub-title">Gupta, O. J. &amp; Bariar, S. (2026). Generation Z and Quality Standards in Management Education: Developing a Tri-Dimensional Scale for Excellence. <span class="pub-journal">International Journal of Educational Reform.</span></div>
           <div class="pub-actions">
-            <a class="pub-doi" href="https://doi.org/10.1177/10567879261472821" target="_blank">DOI: 10.1177/10567879261472821</a>
-            <button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button>
+            <a class="pub-doi" href="https://doi.org/10.1177/10567879261472821" target="_blank" rel="noopener noreferrer">DOI: 10.1177/10567879261472821 ↗</a>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
-        <div class="pub-item" data-tags="q1 abdc-b recent consumer">
-          <div class="pub-badges"><span class="badge bq1">Scopus Q1</span><span class="badge bq2">ABDC-B</span><span class="badge btopic">Consumer Behaviour</span></div>
+        <div class="pub-item" data-tags="q1 abdc recent consumer"
+             data-authors="Gupta, O. J.; Choudhury, M."
+             data-year="2026"
+             data-title="Unveiling the Role of Peer Influence in the Adoption of Eco-Friendly Smartphones"
+             data-journal="International Journal of Quality and Service Sciences"
+             data-vol="" data-issue="" data-pages=""
+             data-doi="10.1108/IJQSS-09-2025-0226"
+             data-url="https://doi.org/10.1108/IJQSS-09-2025-0226">
+          <div class="pub-badges"><span class="badge bq1">Scopus Q1</span><span class="badge bq2">ABDC-B</span></div>
           <div class="pub-title">Gupta, O. J. &amp; Choudhury, M. (2026). Unveiling the Role of Peer Influence in the Adoption of Eco-Friendly Smartphones. <span class="pub-journal">International Journal of Quality and Service Sciences.</span></div>
           <div class="pub-actions">
-            <a class="pub-doi" href="https://doi.org/10.1108/IJQSS-09-2025-0226" target="_blank">DOI: 10.1108/IJQSS-09-2025-0226</a>
-            <button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button>
+            <a class="pub-doi" href="https://doi.org/10.1108/IJQSS-09-2025-0226" target="_blank" rel="noopener noreferrer">DOI: 10.1108/IJQSS-09-2025-0226 ↗</a>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
-        <div class="pub-item" data-tags="recent consumer">
-          <div class="pub-badges"><span class="badge bq2">Scopus Q2</span><span class="badge bq4">ABDC-C</span><span class="badge btopic">Consumer Behaviour</span></div>
+        <div class="pub-item" data-tags="recent education"
+             data-authors="Darda, P.; Gupta, O. J."
+             data-year="2026"
+             data-title="Shadows in the Feed: A Critical Examination of Dark Patterns and User Manipulation on Social Media"
+             data-journal="Asian Journal of Business Ethics"
+             data-vol="" data-issue="" data-pages="1-21"
+             data-doi="10.1007/s13520-026-00254-2"
+             data-url="https://doi.org/10.1007/s13520-026-00254-2">
+          <div class="pub-badges"><span class="badge bq2">Scopus Q2</span><span class="badge bq4">ABDC-C</span></div>
           <div class="pub-title">Darda, P. &amp; Gupta, O. J. (2026). Shadows in the Feed: A Critical Examination of Dark Patterns and User Manipulation on Social Media. <span class="pub-journal">Asian Journal of Business Ethics,</span> 1–21.</div>
           <div class="pub-actions">
-            <a class="pub-doi" href="https://doi.org/10.1007/s13520-026-00254-2" target="_blank">DOI: 10.1007/s13520-026-00254-2</a>
-            <button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button>
+            <a class="pub-doi" href="https://doi.org/10.1007/s13520-026-00254-2" target="_blank" rel="noopener noreferrer">DOI: 10.1007/s13520-026-00254-2 ↗</a>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
-        <div class="pub-item" data-tags="abdc-b recent healthcare">
-          <div class="pub-badges"><span class="badge bq2">Scopus Q2</span><span class="badge bq2">ABDC-B</span><span class="badge bwos">Web of Science</span><span class="badge btopic">Healthcare</span></div>
+        <div class="pub-item" data-tags="abdc recent healthcare"
+             data-authors="Gupta, O. J.; Singh, K.; Yadav, S.; Darda, P.; Parihar, S. S."
+             data-year="2025"
+             data-title="Post-Pandemic Healthcare Choices: SERVQUAL Model and the Influence of Hospital Image"
+             data-journal="Journal of Health Organization and Management"
+             data-vol="39" data-issue="7" data-pages="1380-1400"
+             data-doi="10.1108/JHOM-01-2024-0002"
+             data-url="https://doi.org/10.1108/JHOM-01-2024-0002">
+          <div class="pub-badges"><span class="badge bq2">Scopus Q2</span><span class="badge bq2">ABDC-B</span><span class="badge bwos">Web of Science</span></div>
           <div class="pub-title">Gupta, O. J., Singh, K., Yadav, S., Darda, P. &amp; Parihar, S. S. (2025). Post-Pandemic Healthcare Choices: SERVQUAL Model and the Influence of Hospital Image. <span class="pub-journal">Journal of Health Organization and Management, 39</span>(7), 1380–1400.</div>
           <div class="pub-actions">
-            <a class="pub-doi" href="https://doi.org/10.1108/JHOM-01-2024-0002" target="_blank">DOI: 10.1108/JHOM-01-2024-0002</a>
-            <button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button>
+            <a class="pub-doi" href="https://doi.org/10.1108/JHOM-01-2024-0002" target="_blank" rel="noopener noreferrer">DOI: 10.1108/JHOM-01-2024-0002 ↗</a>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
-        <div class="pub-item" data-tags="recent healthcare">
-          <div class="pub-badges"><span class="badge bq3">Scopus Q3</span><span class="badge bq4">ABDC-C</span><span class="badge bwos">Web of Science</span><span class="badge btopic">Healthcare</span></div>
+        <div class="pub-item" data-tags="recent healthcare"
+             data-authors="Parihar, S. S.; Rana, S.; Gupta, O. J.; Srivastava, V."
+             data-year="2025"
+             data-title="What Helps in Enhancing Pharma Sales? Interplay Between Technology and Human Interaction"
+             data-journal="International Journal of Pharmaceutical and Healthcare Marketing"
+             data-vol="20" data-issue="2" data-pages="311-329"
+             data-doi="10.1108/IJPHM-10-2024-0104"
+             data-url="https://doi.org/10.1108/IJPHM-10-2024-0104">
+          <div class="pub-badges"><span class="badge bq3">Scopus Q3</span><span class="badge bq4">ABDC-C</span><span class="badge bwos">Web of Science</span></div>
           <div class="pub-title">Parihar, S. S., Rana, S., Gupta, O. J. &amp; Srivastava, V. (2025). What Helps in Enhancing Pharma Sales? Interplay Between Technology and Human Interaction. <span class="pub-journal">International Journal of Pharmaceutical and Healthcare Marketing, 20</span>(2), 311–329.</div>
           <div class="pub-actions">
-            <a class="pub-doi" href="https://doi.org/10.1108/IJPHM-10-2024-0104" target="_blank">DOI: 10.1108/IJPHM-10-2024-0104</a>
-            <button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button>
+            <a class="pub-doi" href="https://doi.org/10.1108/IJPHM-10-2024-0104" target="_blank" rel="noopener noreferrer">DOI: 10.1108/IJPHM-10-2024-0104 ↗</a>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
-        <div class="pub-item" data-tags="recent consumer">
-          <div class="pub-badges"><span class="badge bq4">Scopus Q4</span><span class="badge bq4">ABDC-C</span><span class="badge btopic">Consumer Behaviour</span></div>
+        <div class="pub-item" data-tags="recent consumer"
+             data-authors="Darda, P.; Gupta, O. J.; Patra, S. K."
+             data-year="2025"
+             data-title="From Click to Curb in Minutes: Unpacking the Q-Commerce Boom and Its Impact on Consumer Wellbeing in India"
+             data-journal="International Journal of Services &amp; Standards"
+             data-vol="15" data-issue="1/2" data-pages="81-102"
+             data-doi="" data-url="">
+          <div class="pub-badges"><span class="badge bq4">Scopus Q4</span><span class="badge bq4">ABDC-C</span></div>
           <div class="pub-title">Darda, P., Gupta, O. J. &amp; Patra, S. K. (2025). From Click to Curb in Minutes: Unpacking the Q-Commerce Boom and Its Impact on Consumer Wellbeing in India. <span class="pub-journal">International Journal of Services &amp; Standards, 15</span>(1/2), 81–102.</div>
           <div class="pub-actions">
-            <button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
-        <div class="pub-item" data-tags="healthcare consumer">
-          <div class="pub-badges"><span class="badge bq3">Scopus Q3</span><span class="badge bq4">ABDC-C</span><span class="badge bwos">Web of Science</span><span class="badge btopic">Healthcare</span></div>
+        <div class="pub-item" data-tags="healthcare"
+             data-authors="Gupta, O. J.; Srivastava, M. K.; Darda, P.; Yadav, S.; Mishra, V."
+             data-year="2024"
+             data-title="How Consumer Trust Affects the Adoption of e-Healthcare Products on Mobile Apps"
+             data-journal="International Journal of Pharmaceutical and Healthcare Marketing"
+             data-vol="19" data-issue="3" data-pages="351-376"
+             data-doi="10.1108/IJPHM-03-2023-0027"
+             data-url="https://doi.org/10.1108/IJPHM-03-2023-0027">
+          <div class="pub-badges"><span class="badge bq3">Scopus Q3</span><span class="badge bq4">ABDC-C</span><span class="badge bwos">Web of Science</span></div>
           <div class="pub-title">Gupta, O. J., Srivastava, M. K., Darda, P., Yadav, S. &amp; Mishra, V. (2024). How Consumer Trust Affects the Adoption of e-Healthcare Products on Mobile Apps. <span class="pub-journal">International Journal of Pharmaceutical and Healthcare Marketing, 19</span>(3), 351–376.</div>
           <div class="pub-actions">
-            <a class="pub-doi" href="https://doi.org/10.1108/IJPHM-03-2023-0027" target="_blank">DOI: 10.1108/IJPHM-03-2023-0027</a>
-            <button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button>
+            <a class="pub-doi" href="https://doi.org/10.1108/IJPHM-03-2023-0027" target="_blank" rel="noopener noreferrer">DOI: 10.1108/IJPHM-03-2023-0027 ↗</a>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
-        <div class="pub-item" data-tags="abdc-b education">
-          <div class="pub-badges"><span class="badge bq2">Scopus Q2</span><span class="badge bq2">ABDC-B</span><span class="badge btopic">Education</span></div>
+        <div class="pub-item" data-tags="abdc education"
+             data-authors="Darda, P.; Gupta, O. J.; Yadav, S."
+             data-year="2024"
+             data-title="Metamorphosing Traditional Pedagogy: Examining the Transcendent Influence of Alexa in Rural India"
+             data-journal="International Journal of Educational Management"
+             data-vol="38" data-issue="3" data-pages="605-621"
+             data-doi="10.1108/IJEM-07-2023-0347"
+             data-url="https://doi.org/10.1108/IJEM-07-2023-0347">
+          <div class="pub-badges"><span class="badge bq2">Scopus Q2</span><span class="badge bq2">ABDC-B</span></div>
           <div class="pub-title">Darda, P., Gupta, O. J. &amp; Yadav, S. (2024). Metamorphosing Traditional Pedagogy: Examining the Transcendent Influence of Alexa in Rural India. <span class="pub-journal">International Journal of Educational Management, 38</span>(3), 605–621.</div>
           <div class="pub-actions">
-            <a class="pub-doi" href="https://doi.org/10.1108/IJEM-07-2023-0347" target="_blank">DOI: 10.1108/IJEM-07-2023-0347</a>
-            <button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button>
+            <a class="pub-doi" href="https://doi.org/10.1108/IJEM-07-2023-0347" target="_blank" rel="noopener noreferrer">DOI: 10.1108/IJEM-07-2023-0347 ↗</a>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
-        <div class="pub-item" data-tags="q1 healthcare">
-          <div class="pub-badges"><span class="badge bq1">Scopus Q1</span><span class="badge bq4">ABDC-C</span><span class="badge btopic">Healthcare</span></div>
+        <div class="pub-item" data-tags="q1 healthcare education"
+             data-authors="Gupta, O. J.; Yadav, S.; Srivastava, M. K.; Darda, P.; Mishra, V."
+             data-year="2024"
+             data-title="Understanding the Intention to Use Metaverse in Healthcare: A Mixed Method Approach"
+             data-journal="International Journal of Healthcare Management"
+             data-vol="17" data-issue="2" data-pages="318-329"
+             data-doi="10.1080/20479700.2023.2183579"
+             data-url="https://doi.org/10.1080/20479700.2023.2183579">
+          <div class="pub-badges"><span class="badge bq1">Scopus Q1</span><span class="badge bq4">ABDC-C</span></div>
           <div class="pub-title">Gupta, O. J., Yadav, S., Srivastava, M. K., Darda, P. &amp; Mishra, V. (2024). Understanding the Intention to Use Metaverse in Healthcare: A Mixed Method Approach. <span class="pub-journal">International Journal of Healthcare Management, 17</span>(2), 318–329.</div>
           <div class="pub-actions">
-            <a class="pub-doi" href="https://doi.org/10.1080/20479700.2023.2183579" target="_blank">DOI: 10.1080/20479700.2023.2183579</a>
-            <button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button>
+            <a class="pub-doi" href="https://doi.org/10.1080/20479700.2023.2183579" target="_blank" rel="noopener noreferrer">DOI: 10.1080/20479700.2023.2183579 ↗</a>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
-        <div class="pub-item" data-tags="q1 abdc-b education">
-          <div class="pub-badges"><span class="badge bq1">Scopus Q1</span><span class="badge bq2">ABDC-B</span><span class="badge btopic">Education</span></div>
+        <div class="pub-item" data-tags="q1 abdc education"
+             data-authors="Gupta, O. J.; Yadav, S."
+             data-year="2023"
+             data-title="Determinants in Advancement of Teaching and Learning in Higher Education"
+             data-journal="International Journal of Management Education"
+             data-vol="21" data-issue="2" data-pages=""
+             data-doi="" data-url="">
+          <div class="pub-badges"><span class="badge bq1">Scopus Q1</span><span class="badge bq2">ABDC-B</span></div>
           <div class="pub-title">Gupta, O. J. &amp; Yadav, S. (2023). Determinants in Advancement of Teaching and Learning in Higher Education. <span class="pub-journal">International Journal of Management Education, 21</span>(2).</div>
           <div class="pub-actions">
-            <button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
-        <div class="pub-item" data-tags="education">
-          <div class="pub-badges"><span class="badge bwos">Web of Science</span><span class="badge btopic">Education</span></div>
+        <div class="pub-item" data-tags="education"
+             data-authors="Srivastava, M. K.; Gupta, O. J."
+             data-year="2021"
+             data-title="Management Research in Private Institutions of India: Opportunities and Challenges"
+             data-journal="Journal of Contemporary Issues in Business and Government"
+             data-vol="27" data-issue="3" data-pages="1081-1084"
+             data-doi="" data-url="">
+          <div class="pub-badges"><span class="badge bwos">Web of Science</span></div>
           <div class="pub-title">Srivastava, M. K. &amp; Gupta, O. J. (2021). Management Research in Private Institutions of India: Opportunities and Challenges. <span class="pub-journal">Journal of Contemporary Issues in Business and Government, 27</span>(3), 1081–1084.</div>
           <div class="pub-actions">
-            <button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
-        <div class="pub-item" data-tags="consumer">
-          <div class="pub-badges"><span class="badge bsco">Scopus</span><span class="badge btopic">Consumer Behaviour</span></div>
+        <div class="pub-item" data-tags="consumer"
+             data-authors="Gupta, O. J.; Singh, A.; Rai, P."
+             data-year="2019"
+             data-title="Asserting Factors of Consumer Purchase Intention towards Chinese Products on M-Commerce Platform"
+             data-journal="International Journal of Engineering and Advanced Technology"
+             data-vol="9" data-issue="1" data-pages="6871-6879"
+             data-doi="" data-url="">
+          <div class="pub-badges"><span class="badge bsco">Scopus</span></div>
           <div class="pub-title">Gupta, O. J., Singh, A. &amp; Rai, P. (2019). Asserting Factors of Consumer Purchase Intention towards Chinese Products on M-Commerce Platform. <span class="pub-journal">International Journal of Engineering and Advanced Technology, 9</span>(1), 6871–6879.</div>
-          <div class="pub-actions">
-            <button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button>
-          </div>
+          <div class="pub-actions"><button type="button" class="cite-btn">Cite</button></div>
         </div>
 
-        <div class="pub-item" data-tags="consumer">
-          <div class="pub-badges"><span class="badge bsco">Scopus</span><span class="badge btopic">Consumer Behaviour</span></div>
+        <div class="pub-item" data-tags="consumer"
+             data-authors="Rai, P.; Gupta, O. J."
+             data-year="2019"
+             data-title="Measuring the Mediating Effect of Utilitarian Motive in the Relationship of Product Quality, Product Price with Consumer Purchase Intention"
+             data-journal="International Journal of Recent Technology and Engineering"
+             data-vol="8" data-issue="2S10" data-pages="809-816"
+             data-doi="" data-url="">
+          <div class="pub-badges"><span class="badge bsco">Scopus</span></div>
           <div class="pub-title">Rai, P. &amp; Gupta, O. J. (2019). Measuring the Mediating Effect of Utilitarian Motive in the Relationship of Product Quality, Product Price with Consumer Purchase Intention. <span class="pub-journal">International Journal of Recent Technology and Engineering, 8</span>(2S10), 809–816.</div>
-          <div class="pub-actions">
-            <button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button>
-          </div>
+          <div class="pub-actions"><button type="button" class="cite-btn">Cite</button></div>
         </div>
 
-        <div class="pub-item" data-tags="consumer">
+        <div class="pub-item" data-tags="consumer"
+             data-authors="Gupta, O. J.; Singh, A."
+             data-year="2019"
+             data-title="Consumer Animosity Towards Chinese Products: A Case of India"
+             data-journal="SUMEDHA-Journal of Management"
+             data-vol="8" data-issue="1" data-pages="43-57"
+             data-doi="" data-url="">
           <div class="pub-title">Gupta, O. J. &amp; Singh, A. (2019). Consumer Animosity Towards Chinese Products: A Case of India. <span class="pub-journal">SUMEDHA-Journal of Management, 8</span>(1), 43–57.</div>
-          <div class="pub-actions">
-            <button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button>
-          </div>
+          <div class="pub-actions"><button type="button" class="cite-btn">Cite</button></div>
         </div>
-        <div class="pub-item" data-tags="consumer">
+
+        <div class="pub-item" data-tags="consumer"
+             data-authors="Gupta, O. J.; Singh, A."
+             data-year="2017"
+             data-title="Influence of Quality &amp; Design on Purchase Intention: Empirical Study of Chinese Brand"
+             data-journal="SMS Journal of Entrepreneurship &amp; Innovation"
+             data-vol="4" data-issue="1" data-pages="94-103"
+             data-doi="" data-url="">
           <div class="pub-title">Gupta, O. J. &amp; Singh, A. (2017). Influence of Quality &amp; Design on Purchase Intention: Empirical Study of Chinese Brand. <span class="pub-journal">SMS Journal of Entrepreneurship &amp; Innovation, 4</span>(1), 94–103.</div>
-          <div class="pub-actions">
-            <button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button>
-          </div>
+          <div class="pub-actions"><button type="button" class="cite-btn">Cite</button></div>
         </div>
-        <div class="pub-item" data-tags="consumer">
+
+        <div class="pub-item" data-tags="consumer"
+             data-authors="Gupta, O. J.; Singh, A."
+             data-year="2017"
+             data-title="Impact of Relationship Management on Customer Loyalty of e-Wallet Users"
+             data-journal="SMS Journal of Entrepreneurship and Innovation"
+             data-vol="3" data-issue="2" data-pages="42-50"
+             data-doi="" data-url="">
           <div class="pub-title">Gupta, O. J. &amp; Singh, A. (2017). Impact of Relationship Management on Customer Loyalty of e-Wallet Users. <span class="pub-journal">SMS Journal of Entrepreneurship and Innovation, 3</span>(2), 42–50.</div>
-          <div class="pub-actions">
-            <button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button>
-          </div>
-        </div>
-
-        <div class="sec-head" style="margin-top:2rem"><h2 style="font-size:1rem">Book Chapters &amp; Edited Book</h2><div class="sec-line"></div></div>
-        <div class="pub-item" data-tags="consumer"><div class="pub-badges"><span class="badge" style="background:#e8f0fe;color:#1a3a7b;border:1px solid #b0c8f5">Wiley</span></div><div class="pub-title">Darda, P., Pandey, S., Gupta, O. J., Kaur, M. &amp; Gaur, S. (2024). Clubhouse Unleashed: Harnessing Voice for Social Networking &amp; Business Growth. <span class="pub-journal">Wiley.</span> ISBN: 9781394234028.</div><div class="pub-actions"><button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button></div></div>
-        <div class="pub-item" data-tags="education"><div class="pub-badges"><span class="badge" style="background:#e8f0fe;color:#1a3a7b;border:1px solid #b0c8f5">Wiley</span></div><div class="pub-title">Darda, P., Pandey, S., Gupta, O. J., Yadav, S. &amp; Malik, R. (2024). Metaverse: A New Avatar-Based Technology for Diverse Educational Experiences. <span class="pub-journal">Wiley.</span> ISBN: 978-1-394-19999-0.</div><div class="pub-actions"><button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button></div></div>
-        <div class="pub-item" data-tags="consumer"><div class="pub-badges"><span class="badge bsco">Scopus</span><span class="badge" style="background:#fce4ec;color:#880e4f;border:1px solid #f0a0b8">Taylor &amp; Francis</span></div><div class="pub-title">Yadav, S., Gupta, O. J., Darda, P. &amp; Chaudhary, P. (2024). The Role of Big Data in Modern Markets. <span class="pub-journal">Apple Academic Press / Taylor &amp; Francis.</span> ISBN: 9781003538486.</div><div class="pub-actions"><button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button></div></div>
-        <div class="pub-item" data-tags="consumer"><div class="pub-badges"><span class="badge bsco">Scopus</span><span class="badge" style="background:#fce4ec;color:#880e4f;border:1px solid #f0a0b8">CRC / T&amp;F</span></div><div class="pub-title">Yadav, S., Gupta, O. J., Gupta, S. K. &amp; Babu, H. (2023). Blockchain Technology Based Fake News Detection. <span class="pub-journal">AI-based Metaheuristics for Information Security and Digital Media. CRC / Taylor &amp; Francis.</span></div><div class="pub-actions"><button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button></div></div>
-        <div class="pub-item" data-tags="education"><div class="pub-badges"><span class="badge bsco">Scopus</span><span class="badge" style="background:#fce4ec;color:#880e4f;border:1px solid #f0a0b8">Taylor &amp; Francis</span></div><div class="pub-title">Darda, P., Gupta, O. J. &amp; Pendse, M. (2023). Factors Affecting Adoption of E-Learning System During Covid-19. <span class="pub-journal">Advances in Distance Learning in Times of Pandemic. Taylor &amp; Francis.</span></div><div class="pub-actions"><button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button></div></div>
-        <div class="pub-item" data-tags="education"><div class="pub-title">Singh, A., Kumar, R. &amp; Gupta, O. J. (Eds.) (2019). <span class="pub-journal">Entrepreneurship Today: A Case Study Approach.</span> Manakin Press, New Delhi. ISBN: 978-9388342247.</div><div class="pub-actions"><button class="copy-cite-btn" onclick="copyCitation(this)">📋 Copy Citation</button></div></div>
-      </div>
-
-      <div class="no-results" id="noResults">No publications match your current search or filter. Click <strong>All Works</strong> to reset.</div>
-    </section>
-
-    <!-- PEDAGOGY & CLASSROOM LABS -->
-    <section id="labs">
-      <div class="sec-head"><h2>Pedagogy &amp; Research Labs</h2><div class="sec-line"></div></div>
-      <p class="about-text" style="margin-bottom:1.1rem">Experiential marketing simulations, live classroom data experiments, and academic utilities built for PGDM/MBA cohorts and researchers.</p>
-      <div class="labs-grid">
-        <div class="lab-card">
-          <div>
-            <div class="lab-tag">Classroom Simulation</div>
-            <div class="lab-title">Live Perceptual Map</div>
-            <div class="lab-desc">Real-time multi-device student polling app that plots brand positioning across price and quality perceptual dimensions live in class.</div>
-          </div>
-          <a class="lab-link" href="#contact">Request Classroom Demo →</a>
-        </div>
-        <div class="lab-card">
-          <div>
-            <div class="lab-tag">Marketing War Room</div>
-            <div class="lab-title">The CMO Dilemma (STRATOPS)</div>
-            <div class="lab-desc">Competitive strategy simulation featuring ₹50L virtual budgets, Indian generational segments, market research shops, and P&amp;L chaos events.</div>
-          </div>
-          <a class="lab-link" href="#contact">Explore Simulation →</a>
-        </div>
-        <div class="lab-card">
-          <div>
-            <div class="lab-tag">Research Utility</div>
-            <div class="lab-title">JournalScope</div>
-            <div class="lab-desc">Academic verification utility for cross-checking journal Impact Factors, ABDC rankings, Scopus quartiles, and Web of Science indexing.</div>
-          </div>
-          <a class="lab-link" href="#contact">Inquire Access →</a>
+          <div class="pub-actions"><button type="button" class="cite-btn">Cite</button></div>
         </div>
       </div>
-    </section>
 
-    <!-- PATENTS -->
-    <section id="patents">
-      <div class="sec-head"><h2>Patents</h2><div class="sec-line"></div></div>
-      <div class="patent-card">
-        <div class="patent-icon">🛍</div>
-        <div><div class="patent-title">Retail Merchandising Aided by Shop Display Systems</div><div class="patent-num">Application No. 202211009293 A &nbsp;·&nbsp; Published: 25 Feb 2022</div></div>
-      </div>
-      <div class="patent-card">
-        <div class="patent-icon">🚚</div>
-        <div><div class="patent-title">Delivery Allocation System for Logistics and Method Thereof</div><div class="patent-num">Application No. 202221028248 A &nbsp;·&nbsp; Published: 01 Jul 2022</div></div>
-      </div>
-      <div class="patent-card">
-        <div class="patent-icon">🎓</div>
-        <div><div class="patent-title">Voluntary Teaching Based Online Learning System for Enhanced Education and Method Thereof</div><div class="patent-num">Application No. 202221028247 A &nbsp;·&nbsp; Published: 15 Jul 2022</div></div>
-      </div>
+      <h3 class="sub-sec-title">Edited Books &amp; Book Chapters</h3>
+      <div class="pub-item"><div class="pub-badges"><span class="badge bwos">Wiley</span></div><div class="pub-title">Darda, P., Pandey, S., Gupta, O. J., Kaur, M. &amp; Gaur, S. (2024). Clubhouse Unleashed: Harnessing Voice for Social Networking &amp; Business Growth. <span class="pub-journal">Wiley.</span> ISBN: 9781394234028.</div></div>
+      <div class="pub-item"><div class="pub-badges"><span class="badge bwos">Wiley</span></div><div class="pub-title">Darda, P., Pandey, S., Gupta, O. J., Yadav, S. &amp; Malik, R. (2024). Metaverse: A New Avatar-Based Technology for Diverse Educational Experiences. <span class="pub-journal">Wiley.</span> ISBN: 978-1-394-19999-0.</div></div>
+      <div class="pub-item"><div class="pub-badges"><span class="badge bsco">Scopus</span><span class="badge bq1">Taylor &amp; Francis</span></div><div class="pub-title">Yadav, S., Gupta, O. J., Darda, P. &amp; Chaudhary, P. (2024). The Role of Big Data in Modern Markets. <span class="pub-journal">Apple Academic Press / Taylor &amp; Francis.</span> ISBN: 9781003538486.</div></div>
+      <div class="pub-item"><div class="pub-badges"><span class="badge bsco">Scopus</span><span class="badge bq1">CRC / Taylor &amp; Francis</span></div><div class="pub-title">Yadav, S., Gupta, O. J., Gupta, S. K. &amp; Babu, H. (2023). Blockchain Technology Based Fake News Detection. <span class="pub-journal">AI-based Metaheuristics for Information Security and Digital Media. CRC / Taylor &amp; Francis.</span></div></div>
+      <div class="pub-item"><div class="pub-badges"><span class="badge bsco">Scopus</span><span class="badge bq1">Taylor &amp; Francis</span></div><div class="pub-title">Darda, P., Gupta, O. J. &amp; Pendse, M. (2023). Factors Affecting Adoption of E-Learning System During Covid-19. <span class="pub-journal">Advances in Distance Learning in Times of Pandemic. Taylor &amp; Francis.</span></div></div>
+      <div class="pub-item"><div class="pub-badges"><span class="badge bq2">Edited Volume</span></div><div class="pub-title">Singh, A., Kumar, R. &amp; Gupta, O. J. (Eds.) (2019). <span class="pub-journal">Entrepreneurship Today: A Case Study Approach.</span> Manakin Press, New Delhi. ISBN: 978-9388342247.</div></div>
     </section>
 
     <!-- TEACHING -->
     <section id="teaching">
-      <div class="sec-head"><h2>Teaching Experience</h2><div class="sec-line"></div></div>
+      <div class="sec-head">
+        <h2>Teaching &amp; Academic Appointments</h2>
+        <span class="sec-sub">PGDM, FPM &amp; Executive Education</span>
+      </div>
       <div class="exp-item">
-        <div class="exp-top"><span class="exp-role">Assistant Professor – Marketing</span><span class="exp-period">Jan 2023 – Present</span></div>
+        <div class="exp-top"><span class="exp-role">Assistant Professor – Marketing &amp; Chairperson, CLTA</span><span class="exp-period">Jan 2023 – Present</span></div>
         <div class="exp-org">Jaipuria Institute of Management, Lucknow</div>
-        <div class="exp-courses">Consumer Behaviour &nbsp;·&nbsp; Marketing Analytics &nbsp;·&nbsp; B2B Marketing &nbsp;·&nbsp; Luxury Retail</div>
+        <div class="exp-courses">Courses: Consumer Behaviour · Marketing Analytics · B2B Marketing · Luxury Retail</div>
       </div>
       <div class="exp-item">
         <div class="exp-top"><span class="exp-role">Assistant Professor – School of Management (PG)</span><span class="exp-period">Jul 2021 – Jan 2023</span></div>
         <div class="exp-org">Dr. Vishwanath Karad MIT World Peace University, Pune</div>
-        <div class="exp-courses">Consumer Behaviour &nbsp;·&nbsp; Marketing Research &nbsp;·&nbsp; International Marketing &nbsp;·&nbsp; Selling &amp; Negotiation &nbsp;·&nbsp; Marketing Analytics</div>
+        <div class="exp-courses">Courses: Consumer Behaviour · Marketing Research · International Marketing · Selling &amp; Negotiation · Marketing Analytics</div>
       </div>
       <div class="exp-item">
         <div class="exp-top"><span class="exp-role">Assistant Professor – College of Higher Education</span><span class="exp-period">Jul 2018 – Jun 2021</span></div>
         <div class="exp-org">Pranveer Singh Institute of Technology (PSIT), Kanpur</div>
-        <div class="exp-courses">Marketing Management &nbsp;·&nbsp; Business Communication &nbsp;·&nbsp; Managerial Economics &nbsp;·&nbsp; Consumer Behaviour &nbsp;·&nbsp; Export Documentation</div>
+        <div class="exp-courses">Courses: Marketing Management · Business Communication · Managerial Economics · Consumer Behaviour · Export Documentation</div>
       </div>
       <div class="exp-item">
         <div class="exp-top"><span class="exp-role">Assistant Professor – Faculty of Commerce &amp; Management</span><span class="exp-period">May 2015 – Jan 2016</span></div>
         <div class="exp-org">Rama University</div>
-        <div class="exp-courses">Consumer Behaviour &nbsp;·&nbsp; Export Documentation &nbsp;·&nbsp; Business Communication</div>
+        <div class="exp-courses">Courses: Consumer Behaviour · Export Documentation · Business Communication</div>
       </div>
-      <div class="sec-head" style="margin-top:1.75rem"><h2 style="font-size:1rem">Industry Experience</h2><div class="sec-line"></div></div>
+
+      <h3 class="sub-sec-title">Corporate &amp; Industry Foundation</h3>
       <div class="exp-item">
         <div class="exp-top"><span class="exp-role">Export Marketing Executive</span><span class="exp-period">Jan 2014 – Sep 2014</span></div>
         <div class="exp-org">Ozone Overseas Pvt. Ltd.</div>
@@ -665,9 +1599,42 @@ footer a{color:rgba(255,255,255,.85)}
       </div>
     </section>
 
-    <!-- CONFERENCES -->
+    <!-- CONFERENCES & MDP -->
     <section id="conferences">
-      <div class="sec-head"><h2>Talks &amp; Conferences</h2><div class="sec-line"></div></div>
+      <div class="sec-head">
+        <h2>Talks, Conferences &amp; Executive MDPs</h2>
+        <span class="sec-sub">Global &amp; National Forums</span>
+      </div>
+
+      <h3 class="sub-sec-title" style="margin-top:0">Executive MDPs &amp; Invited Keynotes</h3>
+      <div class="conf-card">
+        <div class="conf-title">Customer Relationship Management — Executive MDP Session, Annpurna Finance Pvt. Ltd.</div>
+        <div class="conf-venue">Jaipuria Institute of Management, Lucknow &nbsp;·&nbsp; Jul 2026</div>
+      </div>
+      <div class="conf-card">
+        <div class="conf-title">Mastering the Art of Scholarly Writing for High-Impact Publications</div>
+        <div class="conf-venue">International Conference on Business &amp; Economics, Integral Business School × Széchenyi István University, Hungary &nbsp;·&nbsp; Oct 2025</div>
+      </div>
+      <div class="conf-card">
+        <div class="conf-title">Time Management &amp; Effectiveness — MDP Session (BPCL LPG Division)</div>
+        <div class="conf-venue">Jaipuria Institute of Management, Lucknow &nbsp;·&nbsp; Jan 2025</div>
+      </div>
+      <div class="conf-card">
+        <div class="conf-title">Customer Education and Awareness — Executive MDP Sessions (BPCL &amp; IOCL)</div>
+        <div class="conf-venue">Lucknow · Surat · Vadodara &nbsp;·&nbsp; Dec 2023 &amp; Dec 2024</div>
+      </div>
+
+      <h3 class="sub-sec-title">International Collaborations &amp; Delegations</h3>
+      <div class="conf-card">
+        <div class="conf-title">AIDEDU ERASMUS+ EU Project — Accessible &amp; Inclusive Digitized Education</div>
+        <div class="conf-venue">Institutional Member from JIM, Lucknow &nbsp;·&nbsp; Nov 2023 – Ongoing &nbsp;·&nbsp; Academic Visits to Kathmandu University (Nepal) &amp; University of Alicante (Spain)</div>
+      </div>
+      <div class="conf-card">
+        <div class="conf-title">Indian Youth Delegation to China — Bilateral Youth Exchange Programme</div>
+        <div class="conf-venue">Ministry of Youth Affairs &amp; Sports, Government of India × People's Republic of China &nbsp;·&nbsp; Jun 2017</div>
+      </div>
+
+      <h3 class="sub-sec-title">Selected Conference Presentations</h3>
       <div class="conf-card">
         <div class="conf-title">Retail Reimagined: Chatbots, Omni-Channel Strategies, and the Psychology of Purchase Intent</div>
         <div class="conf-venue">5th Annual International Research Conference, IIM Lucknow &nbsp;·&nbsp; Feb 2026</div>
@@ -681,11 +1648,11 @@ footer a{color:rgba(255,255,255,.85)}
         <div class="conf-venue">2nd International Conference on Behavioural Finance, IIT Allahabad &nbsp;·&nbsp; Jun 2023</div>
       </div>
       <div class="conf-card">
-        <div class="conf-title">Consumer Trust and Willingness to Purchase e-Healthcare Products on Mobile Apps <span class="conf-award">🏆 Best Paper</span></div>
-        <div class="conf-venue">ICRIEMSD-2022, O P Jindal University &nbsp;·&nbsp; Nov 2022</div>
+        <div class="conf-title">Consumer Trust and Willingness to Purchase e-Healthcare Products on Mobile Apps <span class="conf-award">🏆 Best Paper Award</span></div>
+        <div class="conf-venue">ICRIEMSD-2022, O.P. Jindal University &nbsp;·&nbsp; Nov 2022</div>
       </div>
       <div class="conf-card">
-        <div class="conf-title">Consumer Attitude and Purchase Intention: Online Health Insurance Products <span class="conf-award">🏆 Best Paper</span></div>
+        <div class="conf-title">Consumer Attitude and Purchase Intention: Online Health Insurance Products <span class="conf-award">🏆 Best Paper Award</span></div>
         <div class="conf-venue">Sandip University, Nashik &nbsp;·&nbsp; Jul 2022</div>
       </div>
       <div class="conf-card">
@@ -694,220 +1661,243 @@ footer a{color:rgba(255,255,255,.85)}
       </div>
       <div class="conf-card">
         <div class="conf-title">Determinants of Consumers' Intention to Purchase Chinese Products on M-Commerce Platform using CFA</div>
-        <div class="conf-venue">IMRDC2018, IIM Bangalore &nbsp;·&nbsp; Jan 2018</div>
+        <div class="conf-venue">IMRDC 2018, IIM Bangalore &nbsp;·&nbsp; Jan 2018</div>
       </div>
-      <div class="sec-head" style="margin-top:1.75rem"><h2 style="font-size:1rem">Guest Lectures &amp; MDP Sessions</h2><div class="sec-line"></div></div>
-      <div class="conf-card">
-        <div class="conf-title">Mastering the Art of Scholarly Writing for High-Impact Publications</div>
-        <div class="conf-venue">International Conference on Business &amp; Economics, Integral Business School × Szechenyi Istvan University, Hungary &nbsp;·&nbsp; Oct 2025</div>
+    </section>
+
+    <!-- PATENTS -->
+    <section id="patents">
+      <div class="sec-head">
+        <h2>Patents &amp; Intellectual Property</h2>
+        <span class="sec-sub">Indian Patent Office</span>
       </div>
-      <div class="conf-card">
-        <div class="conf-title">Customer Relationship Management — MDP Session, Annpurna Finance Pvt. Ltd.</div>
-        <div class="conf-venue">Jaipuria Institute of Management, Lucknow &nbsp;·&nbsp; Jul 2026</div>
+      <div class="patent-card">
+        <div class="patent-icon">🛍️</div>
+        <div><div class="patent-title">Retail Merchandising Aided by Shop Display Systems</div><div class="patent-num">Application No. 202211009293 A &nbsp;·&nbsp; Published: 25 Feb 2022</div></div>
       </div>
-      <div class="conf-card">
-        <div class="conf-title">Time Management — MDP Session (BPCL LPG Division)</div>
-        <div class="conf-venue">Jaipuria Institute of Management, Lucknow &nbsp;·&nbsp; Jan 2025</div>
+      <div class="patent-card">
+        <div class="patent-icon">🚚</div>
+        <div><div class="patent-title">Delivery Allocation System for Logistics and Method Thereof</div><div class="patent-num">Application No. 202221028248 A &nbsp;·&nbsp; Published: 01 Jul 2022</div></div>
       </div>
-      <div class="conf-card">
-        <div class="conf-title">Customer Education and Awareness — MDP Sessions (BPCL &amp; IOCL)</div>
-        <div class="conf-venue">Lucknow · Surat · Vadodara &nbsp;·&nbsp; Dec 2023 &amp; Dec 2024</div>
+      <div class="patent-card">
+        <div class="patent-icon">🎓</div>
+        <div><div class="patent-title">Voluntary Teaching Based Online Learning System for Enhanced Education and Method Thereof</div><div class="patent-num">Application No. 202221028247 A &nbsp;·&nbsp; Published: 15 Jul 2022</div></div>
       </div>
-      <div class="sec-head" style="margin-top:1.75rem"><h2 style="font-size:1rem">International Activities</h2><div class="sec-line"></div></div>
-      <div class="conf-card">
-        <div class="conf-title">AIDEDU ERASMUS+ EU Project — Accessible &amp; Inclusive Digitized Education</div>
-        <div class="conf-venue">Member from JIM, Lucknow &nbsp;·&nbsp; Nov 2023 – Ongoing &nbsp;·&nbsp; Visited Nepal (Kathmandu University) &amp; Spain (University of Alicante)</div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <div class="sec-head">
+        <h2>Education &amp; Academic Credentials</h2>
+        <span class="sec-sub">Degrees &amp; Fellowships</span>
       </div>
-      <div class="conf-card">
-        <div class="conf-title">Indian Youth Delegation to China — Youth Exchange Programme</div>
-        <div class="conf-venue">Ministry of Youth Affairs &amp; Sports, GoI × People's Republic of China &nbsp;·&nbsp; Jun 2017</div>
+      <div class="edu-grid">
+        <div class="edu-card">
+          <span class="edu-year">2026</span>
+          <div>
+            <div class="edu-deg">Faculty Development Programme — Pedagogy &amp; Research Methods <span class="iima-pill">IIMA Alumni</span></div>
+            <div class="edu-inst">Indian Institute of Management, Ahmedabad — 46th FDP</div>
+            <div class="edu-note">April 7 – May 21, 2026</div>
+          </div>
+        </div>
+        <div class="edu-card">
+          <span class="edu-year">2021</span>
+          <div>
+            <div class="edu-deg">Doctor of Philosophy (Ph.D.) in Marketing</div>
+            <div class="edu-inst">Banaras Hindu University — Institute of Management Studies</div>
+            <div class="edu-note">Dissertation: "Impact of Chinese Products on Consumer Purchase Intention"</div>
+          </div>
+        </div>
+        <div class="edu-card">
+          <span class="edu-year">2013</span>
+          <div>
+            <div class="edu-deg">UGC NET Qualified — Management</div>
+            <div class="edu-inst">University Grants Commission (National Eligibility Test)</div>
+          </div>
+        </div>
+        <div class="edu-card">
+          <span class="edu-year">2012</span>
+          <div>
+            <div class="edu-deg">Master of Business Administration (MBA) — International Business</div>
+            <div class="edu-inst">Devi Ahilya Vishwavidyalaya (DAVV) — School of Economics</div>
+          </div>
+        </div>
+        <div class="edu-card">
+          <span class="edu-year">2009</span>
+          <div>
+            <div class="edu-deg">Bachelor of Arts — Economics &amp; Sociology</div>
+            <div class="edu-inst">VBS Purvanchal University, KBPG College</div>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- CONSULTING -->
     <section id="consulting">
-      <div class="sec-head"><h2>Consulting Services</h2><div class="sec-line"></div></div>
-      <p class="about-text" style="margin-bottom:1.4rem">I help organisations make sense of customer behaviour and build stronger marketing, research, and AI-enabled teaching capabilities &mdash; across consumer markets, healthcare, and management education.</p>
+      <div class="sec-head">
+        <h2>Advisory, Research &amp; Executive Training</h2>
+        <span class="sec-sub">Industry &amp; Academic Collaborations</span>
+      </div>
+      <p class="about-text">I partner with enterprises, healthcare organisations, and higher-education institutions to decode consumer psychology, elevate service quality, and build AI-ready teaching and research capabilities.</p>
 
-      <div class="offer-group-label c-teal">Research-as-a-Service</div>
+      <div class="offer-group-label">Research-as-a-Service</div>
       <div class="offer-grid">
-        <div class="offer-card c-teal">
+        <div class="offer-card">
           <div class="offer-icon">🛍️</div>
-          <div class="offer-title">Consumer Behaviour Research</div>
-          <div class="offer-desc">Understand what drives purchase decisions, brand perception, and preference in your target market.</div>
+          <div class="offer-title">Consumer Behaviour &amp; Brand Diagnostics</div>
+          <div class="offer-desc">Empirical studies uncovering purchase drivers, brand perception, and customer friction across retail and digital channels.</div>
         </div>
-        <div class="offer-card c-teal">
+        <div class="offer-card">
           <div class="offer-icon">🏥</div>
-          <div class="offer-title">Healthcare Marketing Strategy</div>
-          <div class="offer-desc">Measure service quality and patient trust, and identify what's holding back adoption of your digital health or health-tech product.</div>
+          <div class="offer-title">Healthcare &amp; Health-Tech Adoption Strategy</div>
+          <div class="offer-desc">SERVQUAL patient-experience audits and trust-building frameworks for hospitals, pharma brands, and digital health platforms.</div>
         </div>
       </div>
 
-      <div class="offer-group-label c-amber">Corporate Training</div>
+      <div class="offer-group-label">Methodology &amp; Scholarly Coaching</div>
       <div class="offer-grid">
-        <div class="offer-card c-amber">
-          <div class="offer-icon">🤖</div>
-          <div class="offer-title">AI in Teaching &amp; Research</div>
-          <div class="offer-desc">Training faculty and researchers to use AI tools effectively in classrooms and studies.</div>
-        </div>
-      </div>
-
-      <div class="offer-group-label c-indigo">Methodology-as-a-Service</div>
-      <div class="offer-grid">
-        <div class="offer-card c-indigo">
+        <div class="offer-card">
           <div class="offer-icon">📊</div>
-          <div class="offer-title">PLS-SEM / R-Studio</div>
-          <div class="offer-desc">Statistical modelling and scale development support for your research, using SPSS, AMOS, and R-Studio.</div>
+          <div class="offer-title">SEM, PLS-SEM &amp; R-Studio Analytics</div>
+          <div class="offer-desc">End-to-end psychometric scale development, structural equation modelling, and data visualisation support.</div>
         </div>
-        <div class="offer-card c-indigo">
+        <div class="offer-card">
           <div class="offer-icon">✍️</div>
-          <div class="offer-title">Academic Writing Coaching</div>
-          <div class="offer-desc">Coaching to strengthen your paper's chances at high-impact journals.</div>
+          <div class="offer-title">High-Impact Manuscript Mentoring</div>
+          <div class="offer-desc">Structured positioning, methodological rigour reviews, and revision strategy for Scopus Q1/Q2 and ABDC journals.</div>
         </div>
       </div>
 
-      <div class="offer-group-label c-rose">Management Education</div>
+      <div class="offer-group-label">Executive &amp; Faculty Development</div>
       <div class="offer-grid">
-        <div class="offer-card c-rose">
+        <div class="offer-card">
+          <div class="offer-icon">🤖</div>
+          <div class="offer-title">AI in Classroom Pedagogy &amp; Research</div>
+          <div class="offer-desc">Hands-on workshops equipping faculty and corporate teams to integrate generative AI and simulations responsibly.</div>
+        </div>
+        <div class="offer-card">
           <div class="offer-icon">🎓</div>
-          <div class="offer-title">Curriculum &amp; Pedagogy Design</div>
-          <div class="offer-desc">Redesign your programme's curriculum and teaching approach for better outcomes.</div>
+          <div class="offer-title">Curriculum &amp; Experiential Design</div>
+          <div class="offer-desc">Designing outcome-based management modules, business simulations, and corporate MDP training programmes.</div>
         </div>
       </div>
     </section>
 
     <!-- CONTACT -->
     <section id="contact">
-      <div class="sec-head"><h2>Contact &amp; Inquiries</h2><div class="sec-line"></div></div>
+      <div class="sec-head">
+        <h2>Get in Touch</h2>
+        <span class="sec-sub">Inquiries &amp; Collaborations</span>
+      </div>
 
-      <div class="inquiry-box">
-        <h3>Send a Direct Consulting, MDP, or Research Inquiry</h3>
-        <p>Fill out the details below to initiate a conversation regarding corporate training, statistical consulting, or academic collaboration.</p>
-        <form id="inquiryForm" onsubmit="handleInquirySubmit(event)">
-          <!-- Optional: Paste a free Web3Forms access_key below for instant zero-redirect form submissions -->
-          <input type="hidden" name="access_key" id="web3Key" value="">
-          <div class="form-grid">
-            <div class="form-field">
-              <label for="inqName">Your Name *</label>
-              <input type="text" id="inqName" name="name" required placeholder="Dr. / Prof. / Mr. / Ms.">
-            </div>
-            <div class="form-field">
-              <label for="inqEmail">Email Address *</label>
-              <input type="email" id="inqEmail" name="email" required placeholder="you@organization.com">
-            </div>
-            <div class="form-field">
-              <label for="inqOrg">Institution / Organization</label>
-              <input type="text" id="inqOrg" name="organization" placeholder="University or Company Name">
-            </div>
-            <div class="form-field">
-              <label for="inqService">Area of Interest</label>
-              <select id="inqService" name="service">
-                <option value="Consumer Behaviour Research">Consumer Behaviour Research</option>
-                <option value="Healthcare Marketing Strategy">Healthcare Marketing Strategy</option>
-                <option value="Corporate MDP / AI Training">Corporate MDP / AI in Teaching &amp; Research</option>
-                <option value="PLS-SEM / R-Studio Methodology">PLS-SEM / AMOS / R-Studio Modelling</option>
-                <option value="Academic Writing Coaching">Academic Writing Coaching</option>
-                <option value="Curriculum & Pedagogy Labs">Curriculum &amp; Classroom Simulations</option>
-                <option value="Keynote / Guest Lecture">Keynote / Guest Lecture</option>
-              </select>
-            </div>
-            <div class="form-field full">
-              <label for="inqMsg">Brief Message *</label>
-              <textarea id="inqMsg" name="message" rows="3" required placeholder="Share your timeline, objectives, or collaboration details..."></textarea>
-            </div>
-          </div>
-          <button type="submit" class="form-submit" id="inqSubmitBtn">📩 Send Inquiry</button>
-          <div class="form-status" id="inqStatus"></div>
-        </form>
+      <div class="cta-box">
+        <h3>Collaborate on Research, Executive MDPs, or Advisory</h3>
+        <p>Available for corporate training programmes, marketing research consulting, invited keynotes, and scholarly co-authorship.</p>
+        <a class="cta-btn" href="mailto:omjee.gupta@jaipuria.ac.in?subject=Academic%20%2F%20Consulting%20Inquiry%20—%20Dr.%20Om%20Jee%20Gupta&body=Name%3A%20%0D%0AOrganization%3A%20%0D%0AArea%20of%20Collaboration%20(Research%20%2F%20MDP%20%2F%20Consulting%20%2F%20Speaking)%3A%20%0D%0AMessage%3A%20%0D%0A">📩 Send an Inquiry</a>
       </div>
 
       <div class="contact-grid">
         <div class="contact-card">
-          <div class="contact-icon">📧</div>
-          <div class="contact-lbl">Primary</div>
-          <div class="contact-val"><a href="mailto:omjee.soe@hotmail.com">omjee.soe@hotmail.com</a></div>
-        </div>
-        <div class="contact-card">
-          <div class="contact-icon">📧</div>
-          <div class="contact-lbl">Zoho</div>
-          <div class="contact-val"><a href="mailto:om.bhu@zohomail.in">om.bhu@zohomail.in</a></div>
-        </div>
-        <div class="contact-card">
-          <div class="contact-icon">📧</div>
-          <div class="contact-lbl">Official</div>
+          <div class="contact-lbl">Institutional Email</div>
           <div class="contact-val"><a href="mailto:omjee.gupta@jaipuria.ac.in">omjee.gupta@jaipuria.ac.in</a></div>
         </div>
         <div class="contact-card">
-          <div class="contact-icon">📱</div>
-          <div class="contact-lbl">Mobile</div>
+          <div class="contact-lbl">Personal / Research Email</div>
+          <div class="contact-val"><a href="mailto:omjee.soe@hotmail.com">omjee.soe@hotmail.com</a> &nbsp;·&nbsp; <a href="mailto:om.bhu@zohomail.in">om.bhu@zohomail.in</a></div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-lbl">Direct Phone</div>
           <div class="contact-val">+91-971 322 9886</div>
         </div>
-        <div class="contact-card" style="grid-column:1 / -1">
-          <div class="contact-icon">📍</div>
-          <div class="contact-lbl">Location</div>
-          <div class="contact-val">Jaipuria Institute of Management, Vineet Khand, Gomti Nagar, Lucknow, Uttar Pradesh, India</div>
+        <div class="contact-card">
+          <div class="contact-lbl">Academic Office &amp; DIGIPIN</div>
+          <div class="contact-val">
+            <a href="https://www.jaipuria.ac.in/lucknow/" target="_blank" rel="noopener noreferrer">Jaipuria Institute of Management, Gomti Nagar, Lucknow</a><br>
+            <span style="font-size:0.78rem;color:var(--muted)">📌 DIGIPIN: <a href="https://www.google.com/maps?q=26.849771,81.011984" target="_blank" rel="noopener noreferrer">378-KPJ-4853</a></span>
+          </div>
         </div>
-      </div>
-
-      <div class="profile-buttons">
-        <a class="profile-btn" href="https://www.linkedin.com/in/dr-om-jee-gupta-8169b152/" target="_blank">LinkedIn</a>
-        <a class="profile-btn" href="https://www.jaipuria.ac.in/faculty/om-jee-gupta/" target="_blank">Faculty Page</a>
-        <a class="profile-btn" href="https://www.researchgate.net/profile/Om-Gupta-7" target="_blank">ResearchGate</a>
-        <a class="profile-btn" href="https://scholar.google.com/citations?user=wVKD69gAAAAJ&hl=en" target="_blank">Google Scholar</a>
-        <a class="profile-btn" href="https://www.scopus.com/authid/detail.uri?authorId=57211579936" target="_blank">Scopus</a>
-        <a class="profile-btn" href="https://www.linkedin.com/company/108381125/" target="_blank">CLTA</a>
-        <a class="profile-btn" href="https://www.youtube.com/@omjeegupta7" target="_blank">▶ YouTube</a>
       </div>
     </section>
 
   </main>
 </div>
 
+<!-- CITATION MODAL WITH TRUE ITALICS & RICH-TEXT COPY -->
+<div class="modal-backdrop" id="citeModal">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h4>Cite This Publication</h4>
+      <button type="button" class="modal-close" id="closeCiteBtn">&times;</button>
+    </div>
+
+    <div class="cite-tabs" id="citeTabs">
+      <button type="button" class="cite-tab active" data-style="apa">APA (7th)</button>
+      <button type="button" class="cite-tab" data-style="mla">MLA (9th)</button>
+      <button type="button" class="cite-tab" data-style="harvard">Harvard</button>
+      <button type="button" class="cite-tab" data-style="vancouver">Vancouver</button>
+    </div>
+
+    <div class="cite-style-note" id="citeStyleLabel">APA 7th Edition Format</div>
+    <div class="cite-box" id="citeText"></div>
+    <button type="button" class="cta-btn" id="copyCiteBtn" style="background:var(--crimson);color:#fff;border:none;width:100%">Copy Formatted Citation</button>
+  </div>
+</div>
+
 <footer>
-  &copy; 2026 Om Jee Gupta &nbsp;·&nbsp; Assistant Professor of Marketing, Jaipuria Institute of Management, Lucknow<br>
-  <a href="mailto:omjee.soe@hotmail.com">omjee.soe@hotmail.com</a> &nbsp;·&nbsp; <a href="mailto:om.bhu@zohomail.in">om.bhu@zohomail.in</a> &nbsp;·&nbsp; <a href="mailto:omjee.gupta@jaipuria.ac.in">omjee.gupta@jaipuria.ac.in</a>
+  &copy; 2026 Dr. Om Jee Gupta &nbsp;·&nbsp; Assistant Professor of Marketing, Jaipuria Institute of Management, Lucknow<br>
+  <a href="mailto:omjee.gupta@jaipuria.ac.in">omjee.gupta@jaipuria.ac.in</a> &nbsp;·&nbsp; <a href="mailto:omjee.soe@hotmail.com">omjee.soe@hotmail.com</a> &nbsp;·&nbsp; Updated December 2026
 </footer>
 
 <script>
-  // 1. Scroll-spy navigation & section reveal
-  const secs = document.querySelectorAll('section[id]');
-  const links = document.querySelectorAll('.nav-links a');
-  window.addEventListener('scroll', () => {
-    let cur = '';
-    secs.forEach(s => { if (window.scrollY >= s.offsetTop - 90) cur = s.id; });
-    links.forEach(a => {
-      const active = a.getAttribute('href') === '#' + cur;
-      a.style.background = active ? 'rgba(255,255,255,.18)' : '';
-      a.style.color = active ? '#fff' : '';
+document.addEventListener('DOMContentLoaded', () => {
+  // 1. Smooth Scroll & Active Navigation Highlight
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('#navLinks a');
+
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', (e) => {
+      const targetId = anchor.getAttribute('href');
+      if (targetId.length > 1) {
+        const targetEl = document.querySelector(targetId);
+        if (targetEl) {
+          e.preventDefault();
+          targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          history.replaceState(null, '', targetId);
+        }
+      }
     });
   });
 
-  const flipObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) entry.target.classList.add('in-view');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(sec => {
+      if (window.scrollY >= sec.offsetTop - 120) {
+        current = sec.id;
+      }
     });
-  }, { threshold: 0.01, rootMargin: '0px 0px -20px 0px' });
-  secs.forEach(s => flipObserver.observe(s));
-  setTimeout(() => { secs.forEach(s => s.classList.add('in-view')); }, 2500);
+    navLinks.forEach(link => {
+      link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+    });
+  });
 
-  // 2. Interactive Publication Filter & Live Search
-  const pubItems = Array.from(document.querySelectorAll('#pubList .pub-item'));
-  const pubSearch = document.getElementById('pubSearch');
-  const pubCount = document.getElementById('pubCount');
-  const noResults = document.getElementById('noResults');
+  // 2. Publication Search & Tag Filter
   let activeFilter = 'all';
+  const searchInput = document.getElementById('pubSearch');
+  const filterBtns = document.querySelectorAll('#pubFilters .filter-btn');
+  const pubItems = document.querySelectorAll('#pubList .pub-item');
+  const pubCount = document.getElementById('pubCount');
 
-  function applyPubFilters() {
-    const query = pubSearch.value.trim().toLowerCase();
+  function applyPubFilter() {
+    const query = (searchInput.value || '').toLowerCase().trim();
     let visibleCount = 0;
 
     pubItems.forEach(item => {
-      const tags = (item.dataset.tags || '').toLowerCase();
+      const tags = item.getAttribute('data-tags') || '';
       const text = item.textContent.toLowerCase();
-      const matchesTag = activeFilter === 'all' || tags.includes(activeFilter);
-      const matchesSearch = !query || text.includes(query);
+      const tagMatch = activeFilter === 'all' || tags.includes(activeFilter);
+      const queryMatch = !query || text.includes(query);
 
-      if (matchesTag && matchesSearch) {
+      if (tagMatch && queryMatch) {
         item.classList.remove('hidden');
         visibleCount++;
       } else {
@@ -915,115 +1905,198 @@ footer a{color:rgba(255,255,255,.85)}
       }
     });
 
-    pubCount.textContent = `Showing ${visibleCount} of ${pubItems.length}`;
-    noResults.style.display = visibleCount === 0 ? 'block' : 'none';
+    pubCount.textContent = `Showing ${visibleCount} article${visibleCount === 1 ? '' : 's'}`;
   }
 
-  document.querySelectorAll('#pubFilters .filter-btn').forEach(btn => {
+  filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
-      document.querySelectorAll('#pubFilters .filter-btn').forEach(b => b.classList.remove('active'));
+      activeFilter = btn.getAttribute('data-filter');
+      filterBtns.forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      activeFilter = btn.dataset.filter;
-      applyPubFilters();
+      applyPubFilter();
     });
   });
 
-  pubSearch.addEventListener('input', applyPubFilters);
-  applyPubFilters();
-
-  // Sidebar Research Interest tag jump-and-filter
-  function quickTopicFilter(keyword) {
-    document.getElementById('publications').scrollIntoView({ behavior: 'smooth' });
-    document.querySelectorAll('#pubFilters .filter-btn').forEach(b => b.classList.remove('active'));
-    document.querySelector('#pubFilters .filter-btn[data-filter="all"]').classList.add('active');
-    activeFilter = 'all';
-    pubSearch.value = keyword;
-    applyPubFilters();
+  if (searchInput) {
+    searchInput.addEventListener('input', applyPubFilter);
   }
 
-  // 3. One-Click Citation Copy
-  function copyCitation(btn) {
-    const card = btn.closest('.pub-item');
-    const titleText = card.querySelector('.pub-title').textContent.trim();
-    const doiEl = card.querySelector('.pub-doi');
-    const fullCitation = doiEl ? `${titleText} ${doiEl.href}` : titleText;
-
-    navigator.clipboard.writeText(fullCitation).then(() => {
-      const original = btn.innerHTML;
-      btn.innerHTML = '✓ Copied';
-      btn.classList.add('copied');
-      setTimeout(() => {
-        btn.innerHTML = original;
-        btn.classList.remove('copied');
-      }, 2000);
-    });
-  }
-
-  // 4. Live Citation & h-index Fetch via OpenAlex API (Keyless, Free)
-  fetch('https://api.openalex.org/authors?search=Om+Jee+Gupta&per-page=3')
-    .then(r => r.json())
-    .then(data => {
-      const match = (data.results || []).find(a =>
-        (a.last_known_institutions || []).some(i => (i.display_name || '').toLowerCase().includes('jaipuria')) ||
-        (a.display_name || '').toLowerCase() === 'om jee gupta'
-      );
-      if (match && match.cited_by_count > 0) {
-        const hIndex = match.summary_stats?.h_index ? ` (h-${match.summary_stats.h_index})` : '';
-        document.getElementById('live-citations').textContent = match.cited_by_count + '+';
-        document.getElementById('live-citations-lbl').textContent = 'Citations' + hIndex;
-      }
-    })
-    .catch(() => { /* Keeps "2× Best Paper Award" fallback cleanly on offline/error */ });
-
-  // 5. Inquiry Form Handler (Supports Web3Forms API key OR instant email fallback)
-  async function handleInquirySubmit(e) {
-    e.preventDefault();
-    const form = e.target;
-    const key = document.getElementById('web3Key').value.trim();
-    const status = document.getElementById('inqStatus');
-    const btn = document.getElementById('inqSubmitBtn');
-
-    const name = document.getElementById('inqName').value.trim();
-    const email = document.getElementById('inqEmail').value.trim();
-    const org = document.getElementById('inqOrg').value.trim();
-    const service = document.getElementById('inqService').value;
-    const msg = document.getElementById('inqMsg').value.trim();
-
-    if (key) {
-      btn.disabled = true;
-      btn.textContent = 'Sending...';
-      try {
-        const res = await fetch('https://api.web3forms.com/submit', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify({ access_key: key, subject: `Portfolio Inquiry: ${service}`, name, email, organization: org, service, message: msg })
+  // 3. Copy Email Buttons
+  document.querySelectorAll('.copy-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const textToCopy = btn.getAttribute('data-copy');
+      if (navigator.clipboard && textToCopy) {
+        navigator.clipboard.writeText(textToCopy).then(() => {
+          const original = btn.textContent;
+          btn.textContent = 'Copied!';
+          setTimeout(() => { btn.textContent = original; }, 1600);
         });
-        const json = await res.json();
-        status.style.display = 'block';
-        if (json.success) {
-          status.style.color = '#1b5e20';
-          status.textContent = 'Thank you! Your inquiry has been sent directly to Dr. Om Jee Gupta.';
-          form.reset();
-        } else {
-          throw new Error('Submission error');
-        }
-      } catch {
-        status.style.display = 'block';
-        status.style.color = '#9b1c2e';
-        status.textContent = 'Could not send directly. Please email omjee.gupta@jaipuria.ac.in.';
-      } finally {
-        btn.disabled = false;
-        btn.textContent = '📩 Send Inquiry';
       }
-    } else {
-      const subject = encodeURIComponent(`Portfolio Inquiry: ${service} — ${name}`);
-      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nOrganization: ${org}\nArea of Interest: ${service}\n\nMessage:\n${msg}`);
-      window.location.href = `mailto:omjee.gupta@jaipuria.ac.in?cc=omjee.soe@hotmail.com&subject=${subject}&body=${body}`;
-      status.style.display = 'block';
-      status.style.color = '#1b5e20';
-      status.textContent = 'Opening your email client with your pre-filled inquiry...';
-    }
+    });
+  });
+
+  // 4. Multi-Style Citation Engine (APA, MLA, Harvard, Vancouver with True Italics)
+  const citeModal = document.getElementById('citeModal');
+  const citeText = document.getElementById('citeText');
+  const citeStyleLabel = document.getElementById('citeStyleLabel');
+  const closeCiteBtn = document.getElementById('closeCiteBtn');
+  const copyCiteBtn = document.getElementById('copyCiteBtn');
+  const citeTabs = document.querySelectorAll('#citeTabs .cite-tab');
+
+  let currentPubData = null;
+  let currentCiteStyle = 'apa';
+
+  function escapeHTML(str) {
+    return (str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   }
+
+  function formatAuthorsAPA(list) {
+    if (list.length === 1) return list[0];
+    if (list.length === 2) return `${list[0]}, & ${list[1]}`;
+    return `${list.slice(0, -1).join(', ')}, & ${list[list.length - 1]}`;
+  }
+
+  function formatAuthorsHarvard(list) {
+    if (list.length === 1) return list[0];
+    if (list.length === 2) return `${list[0]} and ${list[1]}`;
+    return `${list.slice(0, -1).join(', ')} and ${list[list.length - 1]}`;
+  }
+
+  function formatAuthorsMLA(list) {
+    if (list.length === 1) return list[0];
+    if (list.length === 2) return `${list[0]}, and ${list[1]}`;
+    return `${list[0]}, et al.`;
+  }
+
+  function formatAuthorsVancouver(list) {
+    const clean = list.map(a => {
+      const parts = a.split(',');
+      const last = parts[0].trim();
+      const initials = (parts[1] || '').replace(/[\.\s]/g, '');
+      return `${last} ${initials}`.trim();
+    });
+    if (clean.length <= 6) return clean.join(', ');
+    return `${clean.slice(0, 6).join(', ')}, et al.`;
+  }
+
+  function buildCitationHTML(data, style) {
+    const authors = data.authors.split(';').map(a => a.trim()).filter(Boolean);
+    const year = escapeHTML(data.year);
+    const title = escapeHTML(data.title);
+    const journal = escapeHTML(data.journal);
+    const vol = escapeHTML(data.vol);
+    const issue = escapeHTML(data.issue);
+    const pages = escapeHTML(data.pages);
+    const doi = escapeHTML(data.doi);
+    const url = escapeHTML(data.url);
+    const doiLink = doi ? `https://doi.org/${doi}` : url;
+
+    if (style === 'apa') {
+      const authStr = escapeHTML(formatAuthorsAPA(authors));
+      let journalVolPart = `<em>${journal}</em>`;
+      if (vol) {
+        journalVolPart += `, <em>${vol}</em>${issue ? `(${issue})` : ''}`;
+      }
+      const pageStr = pages ? `, ${pages}` : '';
+      return `${authStr} (${year}). ${title}. ${journalVolPart}${pageStr}.${doiLink ? ' ' + doiLink : ''}`;
+    }
+
+    if (style === 'mla') {
+      const authStr = escapeHTML(formatAuthorsMLA(authors));
+      const volStr = vol ? `, vol. ${vol}` : '';
+      const noStr = issue ? `, no. ${issue}` : '';
+      const pageStr = pages ? `, pp. ${pages}` : '';
+      const linkStr = doi ? `, doi:${doi}` : (url ? `, ${url}` : '');
+      return `${authStr}. "${title}." <em>${journal}</em>${volStr}${noStr}, ${year}${pageStr}${linkStr}.`;
+    }
+
+    if (style === 'harvard') {
+      const authStr = escapeHTML(formatAuthorsHarvard(authors));
+      const volIssue = vol ? (issue ? `, ${vol}(${issue})` : `, ${vol}`) : '';
+      const pageStr = pages ? `, pp. ${pages}` : '';
+      const linkStr = doiLink ? ` Available at: ${doiLink}.` : '';
+      return `${authStr} (${year}) '${title}', <em>${journal}</em>${volIssue}${pageStr}.${linkStr}`;
+    }
+
+    if (style === 'vancouver') {
+      const authStr = escapeHTML(formatAuthorsVancouver(authors));
+      const volIssue = vol ? (issue ? `${vol}(${issue})` : `${vol}`) : '';
+      const pageStr = pages ? `:${pages}` : '';
+      const dateLoc = volIssue ? `${year};${volIssue}${pageStr}.` : `${year}.`;
+      const doiPart = doi ? ` doi:${doi}` : '';
+      return `${authStr}. ${title}. ${journal}. ${dateLoc}${doiPart}`;
+    }
+
+    return '';
+  }
+
+  const styleDescriptions = {
+    apa: 'APA 7th Edition Format (Journal & Volume Italicized)',
+    mla: 'MLA 9th Edition Format',
+    harvard: 'Harvard Referencing Format',
+    vancouver: 'Vancouver (ICMJE) Format'
+  };
+
+  function renderCitation() {
+    if (!currentPubData) return;
+    citeStyleLabel.textContent = styleDescriptions[currentCiteStyle] || '';
+    citeText.innerHTML = buildCitationHTML(currentPubData, currentCiteStyle);
+    copyCiteBtn.textContent = 'Copy Formatted Citation';
+  }
+
+  document.querySelectorAll('.cite-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const card = btn.closest('.pub-item');
+      currentPubData = {
+        authors: card.getAttribute('data-authors') || 'Gupta, O. J.',
+        year: card.getAttribute('data-year') || '2026',
+        title: card.getAttribute('data-title') || card.querySelector('.pub-title').textContent.trim(),
+        journal: card.getAttribute('data-journal') || '',
+        vol: card.getAttribute('data-vol') || '',
+        issue: card.getAttribute('data-issue') || '',
+        pages: card.getAttribute('data-pages') || '',
+        doi: card.getAttribute('data-doi') || '',
+        url: card.getAttribute('data-url') || ''
+      };
+      renderCitation();
+      citeModal.classList.add('open');
+    });
+  });
+
+  citeTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      currentCiteStyle = tab.getAttribute('data-style');
+      citeTabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      renderCitation();
+    });
+  });
+
+  closeCiteBtn.addEventListener('click', () => citeModal.classList.remove('open'));
+  citeModal.addEventListener('click', (e) => {
+    if (e.target === citeModal) citeModal.classList.remove('open');
+  });
+
+  copyCiteBtn.addEventListener('click', async () => {
+    const htmlContent = citeText.innerHTML;
+    const plainContent = citeText.textContent;
+    try {
+      if (navigator.clipboard && window.ClipboardItem) {
+        const htmlBlob = new Blob([`<span style="font-family: 'Times New Roman', serif; font-size: 12pt;">${htmlContent}</span>`], { type: 'text/html' });
+        const textBlob = new Blob([plainContent], { type: 'text/plain' });
+        await navigator.clipboard.write([new ClipboardItem({ 'text/html': htmlBlob, 'text/plain': textBlob })]);
+      } else {
+        await navigator.clipboard.writeText(plainContent);
+      }
+      copyCiteBtn.textContent = '✓ Copied (With Italics Preserved)';
+      setTimeout(() => { copyCiteBtn.textContent = 'Copy Formatted Citation'; }, 2000);
+    } catch (err) {
+      await navigator.clipboard.writeText(plainContent);
+      copyCiteBtn.textContent = '✓ Copied to Clipboard';
+      setTimeout(() => { copyCiteBtn.textContent = 'Copy Formatted Citation'; }, 1800);
+    }
+  });
+});
 </script>
 </body>
 </html>
